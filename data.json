@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:15:00+02:00",
+  "updated": "2026-11-29T18:10:00+02:00",
   "headline": {
     "date": "2026-11-28",
     "title": "Inter – Genoa 4–0: Lautaro marchează, Thuram dublă",
@@ -368,6 +368,26 @@
   },
   "news": [
     {
+      "date": "2026-11-29",
+      "cat": "meci",
+      "title": "Lazio câștigă la Torino; marți, Inter – Genoa în optimile Cupei Italiei",
+      "text": "Liderul a învins Torino cu 2–1 și are 35 de puncte, cu trei mai mult decât Interul, care a trecut provizoriu în fața Romei. Marți, de la 22:00, nerazzurrii o reîntâlnesc pe Genoa în optimile Cupei Italiei; Gazzetta anticipează multe schimbări, cu Stanković regizor și o posibilă șansă ca titular pentru tânărul atacant Lavelli.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/torino-lazio/video-highlights"
+        ],
+        [
+          "FC Inter News",
+          "https://www.fcinternews.it/rassegna/i-gds-i-inter-coppa-italia-provare-lavelli-1-1024304"
+        ],
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/ultimora/calhanoglu-sucic-stankovic-barella-chivu/"
+        ]
+      ]
+    },
+    {
       "date": "2026-11-28",
       "cat": "meci",
       "title": "Inter – Genoa 4–0: Lautaro deschide scorul, dublă Thuram",
@@ -720,30 +740,6 @@
         [
           "Lega Serie A",
           "https://www.legaseriea.it/serie-a/match/97ef80e0aff84867ae6f6c53b2be31e5/parma-vs-roma"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "cat": "meci",
-      "title": "Lazio câștigă cu Lecce și urcă la 4 puncte peste Inter înaintea meciului de la Bergamo",
-      "text": "Liderul a învins Lecce cu 3–0 (Noslin de două ori, Frattesi) și are 32 de puncte, față de 28 ale Interului, care joacă duminică. Tot sâmbătă, Como a trecut de Cagliari cu 2–0. Antrenorul Atalantei, Maurizio Sarri, a spus înaintea meciului că Interul „iese ușor din presing”.",
-      "sources": [
-        [
-          "Sofascore",
-          "https://www.sofascore.com/football/match/lazio-lecce/OdbsZdb"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-12/lazio-lecce/risultato-gol"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-12/como-cagliari/risultato-gol"
-        ],
-        [
-          "Corriere dello Sport",
-          "https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/11/21-152714821/sarri_punge_scamacca_mi_sembra_bloccato_ci_deve_mettere_di_pi"
         ]
       ]
     }
