@@ -1,33 +1,25 @@
 {
-  "updated": "2026-11-28T18:05:00+02:00",
+  "updated": "2026-11-29T10:15:00+02:00",
   "headline": {
     "date": "2026-11-28",
-    "title": "Ziua meciului: Inter – Genoa, pe San Siro, de la 21:45",
-    "text": "După 2–0 cu Stuttgart, Interul revine în campionat pe locul 3, la trei puncte de liderul Lazio. Lautaro ar urma să fie titular pentru prima dată după accidentare, alături de Thuram. Bastoni lipsește circa trei săptămâni după întinderea la cvadriceps, iar Çalhanoğlu și Bonny rămân indisponibili.",
+    "title": "Inter – Genoa 4–0: Lautaro marchează, Thuram dublă",
+    "text": "Interul a obținut a doua victorie la rând după 4–4 de la Bergamo: Lautaro, titular pentru prima dată după accidentare, a deschis scorul, Thuram a marcat de două ori, iar Sučić a reușit din nou din penalty. Nerazzurrii au 32 de puncte. Marți, Genoa revine pe San Siro în optimile Cupei Italiei.",
     "sources": [
       [
-        "Sky Sport",
-        "https://sport.sky.it/calcio/serie-a/2026/11/27/inter-genoa-probabili-formazioni-13-giornata"
-      ],
-      [
-        "Gianluca Di Marzio",
-        "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-genoa-serie-a-news-500012"
-      ],
-      [
         "Inter.it",
-        "https://inter.it/it/notizie/condizioni-infortunio-alessandro-bastoni-novembre-2026"
+        "https://inter.it/it/notizie/inter-genoa-serie-a-2026-27"
+      ],
+      [
+        "Sky Sport",
+        "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/inter-genoa/risultato-gol"
+      ],
+      [
+        "Sofascore",
+        "https://www.sofascore.com/it/news/inter-4-0-genoa-thuram-segna-due-gol-nellinter-che-trasforma-in-rete-ogni-tiro-in-porta"
       ]
     ]
   },
   "fixtures": [
-    {
-      "date": "2026-11-28",
-      "time": "21:45",
-      "comp": "sa",
-      "round": "Etapa 13",
-      "home": "Inter",
-      "away": "Genoa"
-    },
     {
       "date": "2026-12-01",
       "time": "22:00",
@@ -78,6 +70,16 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-11-28",
+      "comp": "sa",
+      "round": "Etapa 13",
+      "home": "Inter",
+      "away": "Genoa",
+      "hs": 4,
+      "as": 0,
+      "scorers": "Lautaro, Thuram 40', 54', Sučić 45'+3' (pen.)"
+    },
     {
       "date": "2026-11-25",
       "comp": "ucl",
@@ -365,6 +367,46 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-11-28",
+      "cat": "meci",
+      "title": "Inter – Genoa 4–0: Lautaro deschide scorul, dublă Thuram",
+      "text": "Lautaro, titular pentru prima dată după accidentare, a marcat la pasa lui Diouf, Thuram a punctat în minutele 40 și 54, iar Sučić a transformat un penalty în prelungirile primei reprize. Provedel, titular în poartă, a salvat de două ori în fața lui Osmajic la 0–0. Interul urcă la 32 de puncte.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://inter.it/it/notizie/inter-genoa-serie-a-2026-27"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/inter-genoa/risultato-gol"
+        ],
+        [
+          "Sofascore",
+          "https://www.sofascore.com/it/news/inter-4-0-genoa-thuram-segna-due-gol-nellinter-che-trasforma-in-rete-ogni-tiro-in-porta"
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "cat": "antrenor",
+      "title": "Chivu după 4–0: „Suntem mereu echipa care trebuie învinsă”",
+      "text": "Antrenorul a lăudat abordarea și atitudinea echipei și a spus că trebuie construit pe ce funcționează. A avut cuvinte bune pentru Provedel și pentru Sučić, care l-a impresionat prin încredere și libertatea mentală.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/11/28/inter-genoa-chivu-intervista-video"
+        ],
+        [
+          "Corriere dello Sport",
+          "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/28-152911772/chivu_applaude_l_inter_ritrovata_contro_il_genoa_non_era_facile_importante_rialzare_la_testa"
+        ],
+        [
+          "Calciomercato",
+          "https://www.calciomercato.com/notizie/inter-chivu-siamo-sempre-la-squadra-da-battere-e-dobbiamo-essere-all-altezza-sappiamo-quanto-vale-provedel/blt81ababe9b735fddc"
+        ]
+      ]
+    },
     {
       "date": "2026-11-28",
       "cat": "meci",
@@ -702,38 +744,6 @@
         [
           "Corriere dello Sport",
           "https://www.corrieredellosport.it/news/calcio/serie-a/atalanta/2026/11/21-152714821/sarri_punge_scamacca_mi_sembra_bloccato_ci_deve_mettere_di_pi"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "cat": "meci",
-      "title": "Sky, Gazzetta și Corriere: Lautaro pornește de pe bancă la Bergamo",
-      "text": "Sky Sport vede un 3-5-2 cu Thuram și Pio Esposito în atac, iar Gazzetta dello Sport și Corriere dello Sport scriu că Lautaro va începe pe bancă și va intra doar în repriza a doua, dacă vor exista condițiile potrivite. Decizia finală vine după ultimele antrenamente de la Appiano.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/11/19/inter-probabile-formazione-atalanta-news"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/news/rassegna-stampa/atalanta-inter-riecco-lautaro-idea-chivu-attacco-akanji-zielinski/"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "cat": "meci",
-      "title": "Atalanta – Inter: duel Lautaro – Pio Esposito pentru un loc lângă Thuram",
-      "text": "Gianluca Di Marzio vede Interul în 3-5-2 la Bergamo, cu Thuram sigur titular iar pentru al doilea loc din atac se dispută Lautaro și Pio Esposito. Zanetti a declarat la Sky că Lautaro face ultimele teste cu medicii; scenariul minim e cel puțin o jumătate de oră pentru căpitan.",
-      "sources": [
-        [
-          "Gianluca Di Marzio",
-          "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-atalanta-serie-a-499683"
-        ],
-        [
-          "Calciomercato",
-          "https://www.calciomercato.com/notizie/inter-zanetti-lancia-lautaro-sta-facendo-le-ultime-prove-coi-medici-da-domani-in-gruppo-punta-l-atalanta/bltc54a76051976bc5c"
         ]
       ]
     }
