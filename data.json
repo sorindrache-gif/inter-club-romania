@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:10:00+02:00",
+  "updated": "2026-11-30T10:10:00+02:00",
   "headline": {
     "date": "2026-11-28",
     "title": "Inter – Genoa 4–0: Lautaro marchează, Thuram dublă",
@@ -370,6 +370,26 @@
     {
       "date": "2026-11-29",
       "cat": "meci",
+      "title": "Roma învinge Monza cu 4–0 și trece din nou în fața Interului",
+      "text": "Giallorossii urcă la 33 de puncte, cu unul peste Inter (32), care rămâne pe locul 3, la trei puncte de liderul Lazio. Tot duminică, Como a învins Juventus cu 3–0. Etapa 13 se încheie luni seară cu Cagliari – Milan.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/calendario-risultati"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/como-juventus/risultato-gol"
+        ],
+        [
+          "Lega Serie A",
+          "https://www.legaseriea.it/serie-a/news/cagliari-milan-cala-il-sipario-sulla-13a-giornata"
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "cat": "meci",
       "title": "Lazio câștigă la Torino; marți, Inter – Genoa în optimile Cupei Italiei",
       "text": "Liderul a învins Torino cu 2–1 și are 35 de puncte, cu trei mai mult decât Interul, care a trecut provizoriu în fața Romei. Marți, de la 22:00, nerazzurrii o reîntâlnesc pe Genoa în optimile Cupei Italiei; Gazzetta anticipează multe schimbări, cu Stanković regizor și o posibilă șansă ca titular pentru tânărul atacant Lavelli.",
       "sources": [
@@ -720,26 +740,6 @@
         [
           "Gianluca Di Marzio",
           "https://www.gianlucadimarzio.com/news-calcio/calhanoglu-infortunio-inter-atalanta-news-499794"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "cat": "meci",
-      "title": "Roma trece de Parma cu 5–1 și depășește provizoriu Interul",
-      "text": "Malen a marcat de patru ori, iar Roma urcă la 30 de puncte, cu două peste Inter, care joacă duminică la Bergamo. Napoli a învins Torino cu 1–0 prin golul lui McTominay.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-12/parma-roma/risultato-gol"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-12/napoli-torino/risultato-gol"
-        ],
-        [
-          "Lega Serie A",
-          "https://www.legaseriea.it/serie-a/match/97ef80e0aff84867ae6f6c53b2be31e5/parma-vs-roma"
         ]
       ]
     }
