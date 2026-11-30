@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:10:00+02:00",
+  "updated": "2026-11-30T18:10:00+02:00",
   "headline": {
     "date": "2026-11-28",
     "title": "Inter – Genoa 4–0: Lautaro marchează, Thuram dublă",
@@ -368,6 +368,26 @@
   },
   "news": [
     {
+      "date": "2026-11-30",
+      "cat": "meci",
+      "title": "Inter – Genoa în Cupa Italiei: Stones, Stanković și Jones, spre titularizare",
+      "text": "Sky Sport anticipează patru schimbări pentru optimile de marți: Stones revine în centrul apărării, Stanković ar juca regizor, Jones mezzală, iar Luis Henrique ar putea primi o nouă șansă în stânga. În atac, Lautaro și Pio Esposito sunt favoriți. Bastoni și Çalhanoğlu lucrează separat, iar Bonny rămâne indisponibil.",
+      "sources": [
+        [
+          "FC Inter News",
+          "https://www.fcinternews.it/focus/i-sky-i-inter-genoa-possibili-scelte-formazione-chivu-1024402"
+        ],
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/news/infortuni/sky-chivu-prepara-4-novita-dal-1-in-coppa-italia-notizie-su-bastoni-calhanoglu-novita-bonny/"
+        ],
+        [
+          "Inter.it",
+          "https://www.inter.it/en/news/training-inter-30-november-2026"
+        ]
+      ]
+    },
+    {
       "date": "2026-11-29",
       "cat": "meci",
       "title": "Roma învinge Monza cu 4–0 și trece din nou în fața Interului",
@@ -720,26 +740,6 @@
         [
           "Calciomercato",
           "https://calciomercato.com/notizie/inter-chivu-striglia-i-suoi-fallita-la-prova-di-maturita-leggerezza-superficialita-e-poca-voglia-nei-duelli/bltbc0ac2aea0707206"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "cat": "accidentare",
-      "title": "Çalhanoğlu iese accidentat la Bergamo: problemă la flexorii coapsei drepte",
-      "text": "Mijlocașul a cerut schimbarea în prima repriză și a fost înlocuit de Sučić. Investigațiile din aceste ore vor stabili gravitatea; Tuttosport avertizează că riscă să lipsească până la finalul lui 2026.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/11/22/calhanoglu-atalanta-inter-infortunio-news"
-        ],
-        [
-          "Tuttosport",
-          "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/11/22-152772723/calhanoglu_ennesimo_infortunio_linter_lo_perde_ancora_e_a_lungo_cos_successo"
-        ],
-        [
-          "Gianluca Di Marzio",
-          "https://www.gianlucadimarzio.com/news-calcio/calhanoglu-infortunio-inter-atalanta-news-499794"
         ]
       ]
     }
