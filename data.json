@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:10:00+02:00",
+  "updated": "2026-12-01T10:15:00+02:00",
   "headline": {
     "date": "2026-11-28",
     "title": "Inter – Genoa 4–0: Lautaro marchează, Thuram dublă",
@@ -252,42 +252,46 @@
     }
   ],
   "table": {
-    "after": 12,
+    "after": 13,
     "rows": [
       {
         "team": "Lazio",
-        "pts": 32
+        "pts": 35
       },
       {
         "team": "Roma",
-        "pts": 30
+        "pts": 33
       },
       {
         "team": "Inter",
-        "pts": 29
+        "pts": 32
       },
       {
         "team": "Milan",
-        "pts": 27
+        "pts": 30
       },
       {
         "team": "Como",
-        "pts": 26
+        "pts": 29
+      },
+      {
+        "team": "Frosinone",
+        "pts": 23
       },
       {
         "team": "Juventus",
         "pts": 21
       },
       {
-        "team": "Frosinone",
-        "pts": 20
-      },
-      {
         "team": "Napoli",
-        "pts": 18
+        "pts": 19
       },
       {
         "team": "Bologna",
+        "pts": 19
+      },
+      {
+        "team": "Atalanta",
         "pts": 18
       },
       {
@@ -297,10 +301,6 @@
       {
         "team": "Genoa",
         "pts": 16
-      },
-      {
-        "team": "Atalanta",
-        "pts": 15
       },
       {
         "team": "Torino",
@@ -315,7 +315,15 @@
         "pts": 10
       },
       {
+        "team": "Udinese",
+        "pts": 9
+      },
+      {
         "team": "Fiorentina",
+        "pts": 9
+      },
+      {
+        "team": "Sassuolo",
         "pts": 9
       },
       {
@@ -323,16 +331,8 @@
         "pts": 8
       },
       {
-        "team": "Sassuolo",
-        "pts": 8
-      },
-      {
-        "team": "Udinese",
-        "pts": 6
-      },
-      {
         "team": "Venezia",
-        "pts": 6
+        "pts": 7
       }
     ]
   },
@@ -367,6 +367,26 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-11-30",
+      "cat": "meci",
+      "title": "Clasamentul după etapa 13: Interul rămâne pe 3, la trei puncte de Lazio",
+      "text": "Lazio (35) și Roma (33) au câștigat și ele, iar Interul are 32 de puncte după 4–0 cu Genoa. Milan a urcat la 30 după 1–0 la Cagliari, prin golul lui Rabiot, iar Como are 29 după 3–0 cu Juventus.",
+      "sources": [
+        [
+          "ESPN",
+          "https://www.espn.com/soccer/standings/_/league/ita.1"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/cagliari-milan/risultato-gol"
+        ],
+        [
+          "Sofascore",
+          "https://www.sofascore.com/news/lecce-1-2-atalanta-zalewski-sets-up-a-win-in-six-minutes"
+        ]
+      ]
+    },
     {
       "date": "2026-11-30",
       "cat": "meci",
@@ -724,22 +744,6 @@
         [
           "Lega Serie A",
           "https://www.legaseriea.it/serie-a/news/atalanta-inter-2026-2027-4-4-cronaca-risultato-gol"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "cat": "antrenor",
-      "title": "Chivu, după 4–4: „Am aruncat două puncte. Superficialitate și puțină dorință în dueluri”",
-      "text": "Antrenorul a spus la DAZN că echipa nu a știut să gestioneze avantajul de două goluri și că a primit prea multe goluri pentru o echipă cu ambiții mari. A criticat și faptul că al doilea gol al Atalantei a venit dintr-un corner executat la fel ca precedentul.",
-      "sources": [
-        [
-          "Corriere dello Sport",
-          "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/22-152775678/chivu_e_l_analisi_dopo_il_pari_contro_l_atalanta_inter_devi_imparare_tanto_da_questa_partita"
-        ],
-        [
-          "Calciomercato",
-          "https://calciomercato.com/notizie/inter-chivu-striglia-i-suoi-fallita-la-prova-di-maturita-leggerezza-superficialita-e-poca-voglia-nei-duelli/bltbc0ac2aea0707206"
         ]
       ]
     }
