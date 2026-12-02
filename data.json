@@ -1,33 +1,25 @@
 {
-  "updated": "2026-12-01T18:05:00+02:00",
+  "updated": "2026-12-02T10:15:00+02:00",
   "headline": {
-    "date": "2026-11-28",
-    "title": "Inter – Genoa 4–0: Lautaro marchează, Thuram dublă",
-    "text": "Interul a obținut a doua victorie la rând după 4–4 de la Bergamo: Lautaro, titular pentru prima dată după accidentare, a deschis scorul, Thuram a marcat de două ori, iar Sučić a reușit din nou din penalty. Nerazzurrii au 32 de puncte. Marți, Genoa revine pe San Siro în optimile Cupei Italiei.",
+    "date": "2026-12-01",
+    "title": "Interul trece de Genoa și e primul calificat în sferturile Cupei Italiei",
+    "text": "Cu o echipă schimbată aproape complet, deținătoarea Cupei a câștigat cu 1–0 prin golul lui Pavard, iar Provedel a apărat un penalty în minutul 94. În sferturi, Interul va juca cu câștigătoarea dintre Bologna și Palermo. Sâmbătă urmează Frosinone – Inter în campionat.",
     "sources": [
       [
         "Inter.it",
-        "https://inter.it/it/notizie/inter-genoa-serie-a-2026-27"
+        "https://www.inter.it/en/news/inter-genoa-coppa-italia-2026-27"
       ],
       [
         "Sky Sport",
-        "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/inter-genoa/risultato-gol"
+        "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/inter-genoa/risultato-gol"
       ],
       [
-        "Sofascore",
-        "https://www.sofascore.com/it/news/inter-4-0-genoa-thuram-segna-due-gol-nellinter-che-trasforma-in-rete-ogni-tiro-in-porta"
+        "Corriere dello Sport",
+        "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/01-152977776/l_inter_batte_il_genoa_con_il_brivido_decide_pavard_provedel_para_un_rigore_al_93_chivu_vola_ai_quarti_di_coppa_italia"
       ]
     ]
   },
   "fixtures": [
-    {
-      "date": "2026-12-01",
-      "time": "22:00",
-      "comp": "ci",
-      "round": "Optimi",
-      "home": "Inter",
-      "away": "Genoa"
-    },
     {
       "date": "2026-12-05",
       "time": "19:00",
@@ -70,6 +62,16 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-01",
+      "comp": "ci",
+      "round": "Optimi",
+      "home": "Inter",
+      "away": "Genoa",
+      "hs": 1,
+      "as": 0,
+      "scorers": "Pavard 33'"
+    },
     {
       "date": "2026-11-28",
       "comp": "sa",
@@ -367,6 +369,46 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-01",
+      "cat": "meci",
+      "title": "Inter – Genoa 1–0 în Cupa Italiei: Pavard decide, Provedel apără un penalty în prelungiri",
+      "text": "Pavard a marcat cu capul în minutul 33, din cornerul lui Mkhitaryan, iar Provedel a apărat lovitura de pedeapsă a lui Messias în minutul 94. Deținătoarea trofeului este prima echipă calificată în sferturi, unde va întâlni câștigătoarea dintre Bologna și Palermo.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://www.inter.it/en/news/inter-genoa-coppa-italia-2026-27"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/inter-genoa/risultato-gol"
+        ],
+        [
+          "Corriere dello Sport",
+          "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/01-152977776/l_inter_batte_il_genoa_con_il_brivido_decide_pavard_provedel_para_un_rigore_al_93_chivu_vola_ai_quarti_di_coppa_italia"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "antrenor",
+      "title": "Chivu: „Provedel sau Martínez? Îi aleg pe amândoi”",
+      "text": "După calificare, Chivu a spus că echipa a tratat meciul de cupă cum trebuia, dar nu l-a închis la timp. Întrebat cine e titular în poartă, a răspuns că amândoi portarii sunt potriviți pentru Inter și că alegerile le face de la meci la meci. L-a lăudat și pe Stanković pentru implicare și energie.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/coppa-italia/2026/12/01/inter-genoa-chivu-intervista-video"
+        ],
+        [
+          "Corriere dello Sport",
+          "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/01-152975866/chivu_netto_provedel_o_martnez_non_vengo_a_dare_sentenze_in_diretta_tv_ma_sono_sicuro_"
+        ],
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/partite/conferenze-stampa/inter-genoa-coppa-italia-chivu-post-partita/"
+        ]
+      ]
+    },
     {
       "date": "2026-11-30",
       "cat": "meci",
@@ -708,42 +750,6 @@
         [
           "ESPN",
           "https://www.espn.com/soccer/standings/_/league/ita.1"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "cat": "accidentare",
-      "title": "Çalhanoğlu ratează Stuttgart și Genoa; investigațiile, marți",
-      "text": "Sky Sport scrie că mijlocașul turc, ieșit în minutul 33 la Bergamo cu o problemă la flexorii coapsei drepte, nu va juca nici miercuri cu Stuttgart, nici sâmbătă cu Genoa. Investigațiile de marți vor stabili durata pauzei; este a doua accidentare musculară a sezonului pentru el, după cea de la adductor din septembrie.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/11/23/calhanoglu-infortunio-inter-news"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/news/infortuni/inter-ansia-calhanoglu-frase-chivu-preoccupa-quando-esami/"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "cat": "meci",
-      "title": "Atalanta – Inter 4–4: hat-trick Pio Esposito, Kessié egalează din penalty în minutul 91",
-      "text": "Interul a condus de trei ori cu două goluri: Esposito a marcat în minutele 16, 32 și 52, iar Sučić a transformat un penalty în minutul 76 pentru 4–2. Atalanta a revenit prin Elmas, De Ketelaere (dublă) și Kessié, din penalty, în prelungiri. Lautaro a revenit pe teren în minutul 77, după mai bine de o lună de pauză.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://www.inter.it/it/notizie/atalanta-inter-serie-a-2026-2027"
-        ],
-        [
-          "Sofascore",
-          "https://www.sofascore.com/news/atalanta-inter-4-4-spectacle-in-bergamo-pio-esposito-hat-trick-kessie-breaks-chivus-heart-in-the-91st-minute"
-        ],
-        [
-          "Lega Serie A",
-          "https://www.legaseriea.it/serie-a/news/atalanta-inter-2026-2027-4-4-cronaca-risultato-gol"
         ]
       ]
     }
