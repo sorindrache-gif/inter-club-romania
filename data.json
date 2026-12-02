@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T10:15:00+02:00",
+  "updated": "2026-12-02T18:10:00+02:00",
   "headline": {
     "date": "2026-12-01",
     "title": "Interul trece de Genoa și e primul calificat în sferturile Cupei Italiei",
@@ -59,6 +59,30 @@
       "round": "Supercoppa",
       "home": "Inter",
       "away": "Lazio"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "13:30",
+      "comp": "sa",
+      "round": "Etapa 17",
+      "home": "Inter",
+      "away": "Sassuolo"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "21:45",
+      "comp": "sa",
+      "round": "Etapa 18",
+      "home": "Lazio",
+      "away": "Inter"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "21:45",
+      "comp": "sa",
+      "round": "Etapa 19",
+      "home": "Inter",
+      "away": "Juventus"
     }
   ],
   "results": [
@@ -369,6 +393,26 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-02",
+      "cat": "antrenament",
+      "title": "Bonny se antrenează parțial cu grupul; poate fi convocat la Frosinone",
+      "text": "Sky Sport scrie că atacantul, oprit din 8 noiembrie de o problemă la flexorii coapsei drepte, a reluat parțial lucrul cu echipa. Antrenamentele următoare vor decide dacă intră în lot pentru Frosinone – Inter de sâmbătă sau dacă revine cu Borussia Dortmund. Bastoni și Çalhanoğlu sunt așteptați înapoi în a doua jumătate a lui decembrie.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/02/bonny-infortunio-inter-news"
+        ],
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/ultimora/appiano-bonny-rientro-parziale-gruppo-inter-frosinone/"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/01/serie-a-indisponibili-infortunati-squalificati-giornata-14"
+        ]
+      ]
+    },
     {
       "date": "2026-12-01",
       "cat": "meci",
@@ -732,34 +776,9 @@
           "https://www.fcinter1908.it/partite/conferenze-stampa/chivu-non-si-giudica-inter-minuti-thuram-calhanoglu/"
         ]
       ]
-    },
-    {
-      "date": "2026-11-23",
-      "cat": "meci",
-      "title": "Clasamentul după etapa 12: Interul coboară pe locul 3, la trei puncte de Lazio",
-      "text": "Lazio (32) și Roma (30), ambele victorioase, au trecut în fața Interului, care are 29 de puncte după 4–4 de la Bergamo. Milan urcă la 27 după 5–1 cu Frosinone. Etapa s-a încheiat luni cu Monza – Fiorentina 3–0.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/classifica"
-        ],
-        [
-          "Lega Serie A",
-          "https://www.legaseriea.it/serie-a/news/monza-fiorentina-2026-2027-3-0-cronaca-risultato-gol"
-        ],
-        [
-          "ESPN",
-          "https://www.espn.com/soccer/standings/_/league/ita.1"
-        ]
-      ]
     }
   ],
   "injuries": [
-    {
-      "player": "Ange-Yoan Bonny",
-      "status": "out",
-      "note": "Problemă la flexorii coapsei drepte. Sky: revenire în grup la o săptămână după Stanković; țintă de joc Frosinone (5 dec) sau Dortmund (9 dec), alte surse indică 13 sau 18 decembrie."
-    },
     {
       "player": "Hakan Çalhanoğlu",
       "status": "out",
@@ -769,6 +788,11 @@
       "player": "Alessandro Bastoni",
       "status": "out",
       "note": "Întindere la cvadricepsul coapsei stângi (oficial, 27 nov). Circa trei săptămâni; țintă: Lecce (18 dec) sau Supercupa cu Lazio (22 dec)."
+    },
+    {
+      "player": "Ange-Yoan Bonny",
+      "status": "doubt",
+      "note": "Problemă la flexorii coapsei drepte din 8 noiembrie. Antrenament parțial cu grupul din 2 decembrie; posibil convocat pentru Frosinone (5 dec) sau Dortmund (9 dec)."
     },
     {
       "player": "Piotr Zieliński",
