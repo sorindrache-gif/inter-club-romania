@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:10:00+02:00",
+  "updated": "2026-12-03T10:15:00+02:00",
   "headline": {
     "date": "2026-12-01",
     "title": "Interul trece de Genoa și e primul calificat în sferturile Cupei Italiei",
@@ -647,6 +647,26 @@
     },
     {
       "date": "2026-11-26",
+      "cat": "club",
+      "title": "Oficial: Carlos Augusto și-a prelungit contractul până în 2031",
+      "text": "Brazilianul a semnat noul contract la sediul clubului, cu trei ani peste vechea scadență din 2028. Potrivit Corriere dello Sport, salariul urcă de la circa 2,2 la aproximativ 3,5 milioane de euro pe sezon, inclusiv bonusuri. „Îl așteptam de mult. Voi răsplăti încrederea”, a spus fundașul.",
+      "sources": [
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/calciomercato/mercato-inter/ufficiale-inter-ce-il-rinnovo-di-carlos-augusto-fino-al-2031-la-nota-del-club/"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calciomercato/2026/11/26/inter-carlos-augusto-rinnovo-calciomercato-news"
+        ],
+        [
+          "Corriere dello Sport",
+          "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/26-152856120/carlos_augusto_rinnova_con_l_inter_ripagher_la_fiducia_i_dettagli_dell_accordo"
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-26",
       "cat": "accidentare",
       "title": "Bastoni, ieșit cu dureri la cvadriceps; Chivu exclude o leziune",
       "text": "Fundașul a cerut schimbarea în minutul 40 al meciului cu Stuttgart, din cauza unei dureri la cvadricepsul coapsei stângi, și a fost înlocuit de Dimarco. Chivu a spus că nu crede într-o leziune și că e vorba de o întărire musculară; investigațiile vor clarifica situația înaintea meciului cu Genoa.",
@@ -756,26 +776,6 @@
           "https://www.fcinternews.it/in-primo-piano/ferma-calhanoglu-inter-punta-riaverlo-supercoppa-italiana-1023942"
         ]
       ]
-    },
-    {
-      "date": "2026-11-24",
-      "cat": "antrenor",
-      "title": "Chivu înainte de Stuttgart: „Suntem o echipă cu caracter”; Zieliński nu va juca",
-      "text": "La conferința de dinaintea meciului de miercuri, Chivu a spus că Interul nu trebuie judecat după zece minute și că știe ce urmărește. Zieliński nu va fi disponibil, Lautaro și Thuram vor fi evaluați, iar Stones va fi convocat. Pentru locul lui Çalhanoğlu, Sky îl vede favorit pe Sučić.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://www.inter.it/it/notizie/conferenza-stampa-chivu-vigilia-inter-stoccarda-champions-league-2026-27"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/champions-league/2026/11/24/inter-stoccarda-chivu-intervista-video"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/partite/conferenze-stampa/chivu-non-si-giudica-inter-minuti-thuram-calhanoglu/"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -792,7 +792,7 @@
     {
       "player": "Ange-Yoan Bonny",
       "status": "doubt",
-      "note": "Problemă la flexorii coapsei drepte din 8 noiembrie. Antrenament parțial cu grupul din 2 decembrie; posibil convocat pentru Frosinone (5 dec) sau Dortmund (9 dec)."
+      "note": "Problemă la flexorii coapsei drepte din 8 noiembrie. Antrenament parțial cu grupul; potrivit FC Inter 1908 va face deplasarea la Frosinone (5 dec), urmând ca Chivu să decidă dacă îi dă minute."
     },
     {
       "player": "Piotr Zieliński",
@@ -824,9 +824,9 @@
     },
     {
       "title": "Prelungire Carlos Augusto până în 2031",
-      "text": "Draftul acordului e aproape de finalizare, potrivit lui Fabrizio Romano; semnătura ar putea veni până la mijlocul lui decembrie, la circa 3,5 milioane net plus bonusuri.",
-      "level": 4,
-      "source": "https://www.fcinter1908.it/calciomercato/mercato-inter/sky-carlos-augusto-ci-siamo-rinnovo-con-linter-a-un-passo-presto-il-comunicato-i-dettagli/"
+      "text": "Oficial din 26 noiembrie: contract până pe 30 iunie 2031, la circa 3,5 milioane pe sezon cu bonusuri.",
+      "level": 5,
+      "source": "https://sport.sky.it/calciomercato/2026/11/26/inter-carlos-augusto-rinnovo-calciomercato-news"
     },
     {
       "title": "Prelungire Çalhanoğlu",
