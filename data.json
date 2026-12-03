@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T10:15:00+02:00",
+  "updated": "2026-12-03T18:10:00+02:00",
   "headline": {
     "date": "2026-12-01",
     "title": "Interul trece de Genoa și e primul calificat în sferturile Cupei Italiei",
@@ -394,6 +394,26 @@
   },
   "news": [
     {
+      "date": "2026-12-03",
+      "cat": "antrenament",
+      "title": "Bonny, complet refăcut: s-a antrenat cu tot grupul înainte de Frosinone",
+      "text": "Atacantul ivorian e disponibil pentru meciul de sâmbătă, după accidentarea de la începutul lui noiembrie. Doar Çalhanoğlu și Bastoni au lucrat separat; pentru turc există un optimism prudent privind Supercupa din 22 decembrie. În atac, Sky îi vede favoriți pe Thuram și Lautaro.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/video/2026/12/03/inter-news-bonny-calhanoglu-bastoni-allenamento-1144924"
+        ],
+        [
+          "Calciomercato",
+          "https://www.calciomercato.com/notizie/inter-chivu-sorride-bonny-recuperato-per-la-partita-contro-il-frosinone-calhanoglu-e-bastoni-ancora-a-parte/blt2c6bbafcc8d45bcd"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/inter-ultime-vista-frosinone-bonny-torna-500243"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-02",
       "cat": "antrenament",
       "title": "Bonny se antrenează parțial cu grupul; poate fi convocat la Frosinone",
@@ -756,33 +776,13 @@
           "https://www.uefa.com/uefachampionsleague/news/02ab-222684fc8e44-2b1a32c90a7a-1000--champions-league-highlights-and-round-up-real-madrid-sta/"
         ]
       ]
-    },
-    {
-      "date": "2026-11-24",
-      "cat": "accidentare",
-      "title": "Oficial: Çalhanoğlu are o întindere la flexorii coapsei drepte",
-      "text": "Investigațiile de la Humanitas au arătat un „risentimento muscolare” la flexorii coapsei drepte, a anunțat clubul. Presa estimează trei–patru săptămâni de pauză, iar Interul speră să-l recupereze pentru Supercupa cu Lazio, pe 22 decembrie; până atunci ar rata Stuttgart, Dortmund, cele două meciuri cu Genoa, Frosinone, Torino și Lecce.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://inter.it/it/notizie/condizioni-infortunio-hakan-calhanoglu-novembre-2026"
-        ],
-        [
-          "Tuttosport",
-          "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/11/24-152805097/tegola_calhanoglu_per_quanto_lo_perde_l_inter_l_esito_degli_esami_e_quali_partite_salta"
-        ],
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/in-primo-piano/ferma-calhanoglu-inter-punta-riaverlo-supercoppa-italiana-1023942"
-        ]
-      ]
     }
   ],
   "injuries": [
     {
       "player": "Hakan Çalhanoğlu",
       "status": "out",
-      "note": "Întindere la flexorii coapsei drepte (oficial, 24 nov). Trei–patru săptămâni; țintă: Supercupa cu Lazio (22 dec)."
+      "note": "Întindere la flexorii coapsei drepte (oficial, 24 nov). Lucrează separat; optimism prudent pentru Supercupa cu Lazio (22 dec)."
     },
     {
       "player": "Alessandro Bastoni",
@@ -791,8 +791,8 @@
     },
     {
       "player": "Ange-Yoan Bonny",
-      "status": "doubt",
-      "note": "Problemă la flexorii coapsei drepte din 8 noiembrie. Antrenament parțial cu grupul; potrivit FC Inter 1908 va face deplasarea la Frosinone (5 dec), urmând ca Chivu să decidă dacă îi dă minute."
+      "status": "back",
+      "note": "Problemă la flexorii coapsei drepte din 8 noiembrie. S-a antrenat complet cu grupul pe 3 decembrie și e disponibil pentru Frosinone."
     },
     {
       "player": "Piotr Zieliński",
