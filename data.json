@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-04T18:05:00+02:00",
+  "updated": "2026-12-05T10:10:00+02:00",
   "headline": {
-    "date": "2026-12-01",
-    "title": "Interul trece de Genoa și e primul calificat în sferturile Cupei Italiei",
-    "text": "Cu o echipă schimbată aproape complet, deținătoarea Cupei a câștigat cu 1–0 prin golul lui Pavard, iar Provedel a apărat un penalty în minutul 94. În sferturi, Interul va juca cu câștigătoarea dintre Bologna și Palermo. Sâmbătă urmează Frosinone – Inter în campionat.",
+    "date": "2026-12-05",
+    "title": "Ziua meciului: Frosinone – Inter, de la 19:00",
+    "text": "Interul, pe locul 3 cu 32 de puncte, joacă pe terenul surprizei sezonului, Frosinone, care a câștigat ultimele șase meciuri de acasă. Pentru prima dată în 51 de zile, Chivu are la dispoziție toți cei patru atacanți, după revenirea lui Bonny; lipsesc doar Çalhanoğlu și Bastoni. Miercuri urmează Borussia Dortmund – Inter în Champions League.",
     "sources": [
       [
-        "Inter.it",
-        "https://www.inter.it/en/news/inter-genoa-coppa-italia-2026-27"
-      ],
-      [
         "Sky Sport",
-        "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/inter-genoa/risultato-gol"
+        "https://sport.sky.it/calcio/serie-a/2026/12/04/frosinone-inter-probabili-formazioni-14-giornata"
       ],
       [
-        "Corriere dello Sport",
-        "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/01-152977776/l_inter_batte_il_genoa_con_il_brivido_decide_pavard_provedel_para_un_rigore_al_93_chivu_vola_ai_quarti_di_coppa_italia"
+        "FC Inter News",
+        "https://www.fcinternews.it/focus/inter-chivu-bonny-rientro-attacco-1024690"
+      ],
+      [
+        "FC Inter 1908",
+        "https://www.fcinter1908.it/ultimora/fcin1908-inter-chivu-ritrova-due-pedine-per-frosinone-calhanoglu-e-bastoni/"
       ]
     ]
   },
@@ -394,6 +394,26 @@
   },
   "news": [
     {
+      "date": "2026-12-05",
+      "cat": "meci",
+      "title": "Bonny revine: Chivu are din nou toți cei patru atacanți după 51 de zile",
+      "text": "Tuttosport notează că, odată cu revenirea ivorianului, Lautaro, Thuram, Pio Esposito și Bonny sunt disponibili în același timp pentru prima dată din octombrie. Pentru Frosinone, Thuram și Lautaro sunt favoriți ca titulari; în poartă, întrebat dacă joacă Provedel sau Martínez, Chivu a răspuns: „Amândoi”.",
+      "sources": [
+        [
+          "FC Inter News",
+          "https://www.fcinternews.it/focus/inter-chivu-bonny-rientro-attacco-1024690"
+        ],
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/ultimora/fcin1908-inter-chivu-ritrova-due-pedine-per-frosinone-calhanoglu-e-bastoni/"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/04/frosinone-inter-probabili-formazioni-14-giornata"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-04",
       "cat": "meci",
       "title": "Spre Frosinone – Inter: revine cuplul Thuram – Lautaro, Provedel rămâne în poartă",
@@ -754,22 +774,6 @@
         [
           "Sky Sport",
           "https://sport.sky.it/calcio/champions-league/partite/2026/giornata-5/inter-stoccarda/risultato-gol"
-        ],
-        [
-          "UEFA",
-          "https://www.uefa.com/uefachampionsleague/match/2049635--inter-vs-stuttgart/"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "cat": "antrenor",
-      "title": "Chivu după Stuttgart: „Buni la toate: mentalitate, organizare, energie”",
-      "text": "Antrenorul a lăudat reacția echipei după 4–4 de la Bergamo. UEFA notează că Interul a marcat în nouă meciuri consecutive de Champions League, egalând recordul clubului din perioada 1999–2002.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://www.inter.it/it/notizie/chivu-intervista-post-inter-stoccarda-champions-league-2026-27"
         ],
         [
           "UEFA",
