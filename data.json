@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:10:00+02:00",
+  "updated": "2026-12-05T18:10:00+02:00",
   "headline": {
     "date": "2026-12-05",
     "title": "Ziua meciului: Frosinone – Inter, de la 19:00",
@@ -396,6 +396,26 @@
     {
       "date": "2026-12-05",
       "cat": "meci",
+      "title": "Frosinone – Inter, echipele de start: Stones titular, Sučić regizor, Thuram și Lautaro în atac",
+      "text": "Chivu începe cu Provedel; Akanji, Stones, Carlos Augusto; Spence, Barella, Sučić, Zieliński, Dimarco; Thuram, Lautaro. Bastoni lipsește, iar Bisseck nu e disponibil. Meciul începe la 19:00, ora României, și e arbitrat de Marinelli.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/frosinone-inter/risultato-gol"
+        ],
+        [
+          "FC Inter News",
+          "https://www.fcinternews.it/in-primo-piano/i-live-i-frosinone-inter-1024730"
+        ],
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/ultimora/frosinone-inter-le-formazioni-ufficiali-provedel-in-porta-ce-stones-e-in-attacco/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "cat": "meci",
       "title": "Bonny revine: Chivu are din nou toți cei patru atacanți după 51 de zile",
       "text": "Tuttosport notează că, odată cu revenirea ivorianului, Lautaro, Thuram, Pio Esposito și Bonny sunt disponibili în același timp pentru prima dată din octombrie. Pentru Frosinone, Thuram și Lautaro sunt favoriți ca titulari; în poartă, întrebat dacă joacă Provedel sau Martínez, Chivu a răspuns: „Amândoi”.",
       "sources": [
@@ -760,26 +780,6 @@
           "https://www.inter.it/it/notizie/classifica-league-phase-inter-calendario-champions-league-26-27"
         ]
       ]
-    },
-    {
-      "date": "2026-11-25",
-      "cat": "meci",
-      "title": "Inter – Stuttgart 2–0: Sučić din penalty și Lautaro, golul revenirii",
-      "text": "Sučić a deschis scorul în minutul 57, din penalty acordat după VAR pentru un henț al lui Vagnoman, iar Lautaro, intrat de pe bancă, a închis meciul în minutul 74, la pasa lui Dimarco. Barella a nimerit bara. Este a treia victorie consecutivă în Champions League, iar Interul are 9 puncte după cinci etape.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://inter.it/it/notizie/inter-stoccarda-champions-league-2026-27"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/champions-league/partite/2026/giornata-5/inter-stoccarda/risultato-gol"
-        ],
-        [
-          "UEFA",
-          "https://www.uefa.com/uefachampionsleague/match/2049635--inter-vs-stuttgart/"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -792,6 +792,11 @@
       "player": "Alessandro Bastoni",
       "status": "out",
       "note": "Întindere la cvadricepsul coapsei stângi (oficial, 27 nov). Circa trei săptămâni; țintă: Lecce (18 dec) sau Supercupa cu Lazio (22 dec)."
+    },
+    {
+      "player": "Yann Bisseck",
+      "status": "doubt",
+      "note": "Indisponibil pentru Frosinone (5 dec), potrivit FC Inter News; detaliile despre problemă nu au fost comunicate."
     },
     {
       "player": "Ange-Yoan Bonny",
