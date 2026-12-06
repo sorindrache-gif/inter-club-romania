@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:15:00+02:00",
+  "updated": "2026-12-06T18:10:00+02:00",
   "headline": {
     "date": "2026-12-05",
     "title": "Frosinone – Inter 4–4: revenire de la 1–4, dublă Pio Esposito",
@@ -396,6 +396,42 @@
   },
   "news": [
     {
+      "date": "2026-12-06",
+      "cat": "accidentare",
+      "title": "Bisseck, problemă la gleznă: ținta este meciul de la Dortmund",
+      "text": "Yann Bisseck a rămas la Appiano Gentile și a ratat partida de la Frosinone din cauza unui disconfort la gleznă. Potrivit Sky Sport și Corriere dello Sport, problema nu îngrijorează, iar fundașul german poate recupera pentru Borussia Dortmund – Inter, miercuri. Bastoni și Çalhanoğlu rămân indisponibili.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/04/bisseck-infortunio-inter-news"
+        ],
+        [
+          "FC Inter 1908 (Corriere dello Sport)",
+          "https://www.fcinter1908.it/senza-categoria/inter-bisseck-out-oggi-a-frosinone-ma-ce-gia-la-data-di-rientro/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "cat": "meci",
+      "title": "După 4–4 de la Frosinone, apărarea Interului e sub lupă: 21 de goluri primite în 14 etape",
+      "text": "Revenirea de la 1–4 nu a șters problemele defensive: Interul a primit 21 de goluri în primele 14 etape de Serie A, inclusiv câte patru la Atalanta și la Frosinone. Gazzetta dello Sport a criticat prima repriză de la Frosinone, iar Chivu a recunoscut după meci că echipa nu reușește să păstreze continuitatea în faza defensivă.",
+      "sources": [
+        [
+          "FC Inter News (Gazzetta dello Sport)",
+          "https://www.fcinternews.it/focus/i-gds-i-rimonta-cancella-problemi-difesa-incubo-esposito-salva-chivu-1024829"
+        ],
+        [
+          "Football Italia",
+          "https://football-italia.net/chivu-i-saw-a-reaction-from-inter-at-half-time/"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/05/chivu-frosinone-inter-intervista-video"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-05",
       "cat": "meci",
       "title": "Frosinone – Inter 4–4: de la 1–4 la egal, cu două goluri în ultimele minute",
@@ -746,46 +782,6 @@
           "https://www.fcinternews.it/in-primo-piano/i-sky-i-inter-genoa-buone-notizie-chivu-zielinski-tornato-1024164"
         ]
       ]
-    },
-    {
-      "date": "2026-11-27",
-      "cat": "antrenament",
-      "title": "Spre Inter – Genoa: Bastoni, spre absență; Zieliński și Bonny lucrează separat",
-      "text": "Gazzetta dello Sport scrie că Bastoni, ieșit cu dureri la cvadriceps cu Stuttgart, nu ar trebui să fie disponibil sâmbătă, iar Carlos Augusto i-ar lua locul în apărare. La Appiano, Zieliński, care acuză în continuare dureri la picior, și Bonny s-au antrenat din nou separat.",
-      "sources": [
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/news/rassegna-stampa/inter-bastoni-fiato-sospeso-genoa-chivu-un-piano/"
-        ],
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/focus/fcin-appiano-bonny-zielinski-parte-bastoni-domani-esami-1024114"
-        ],
-        [
-          "Calciomercato",
-          "https://www.calciomercato.com/notizie/inter-infortunio-bastoni-cosa-si-e-fatto-quando-torna-e-quante-partite-salta/bltb9bf5d949cba0fc2"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "cat": "club",
-      "title": "Oficial: Carlos Augusto și-a prelungit contractul până în 2031",
-      "text": "Brazilianul a semnat noul contract la sediul clubului, cu trei ani peste vechea scadență din 2028. Potrivit Corriere dello Sport, salariul urcă de la circa 2,2 la aproximativ 3,5 milioane de euro pe sezon, inclusiv bonusuri. „Îl așteptam de mult. Voi răsplăti încrederea”, a spus fundașul.",
-      "sources": [
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/calciomercato/mercato-inter/ufficiale-inter-ce-il-rinnovo-di-carlos-augusto-fino-al-2031-la-nota-del-club/"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calciomercato/2026/11/26/inter-carlos-augusto-rinnovo-calciomercato-news"
-        ],
-        [
-          "Corriere dello Sport",
-          "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/26-152856120/carlos_augusto_rinnova_con_l_inter_ripagher_la_fiducia_i_dettagli_dell_accordo"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -802,7 +798,7 @@
     {
       "player": "Yann Bisseck",
       "status": "doubt",
-      "note": "Indisponibil pentru Frosinone (5 dec), potrivit FC Inter News; detaliile despre problemă nu au fost comunicate."
+      "note": "Disconfort la gleznă; a ratat meciul de la Frosinone (5 dec). Problema nu pare gravă, iar ținta este Borussia Dortmund – Inter (9 dec), potrivit Sky Sport și Corriere dello Sport."
     },
     {
       "player": "Ange-Yoan Bonny",
