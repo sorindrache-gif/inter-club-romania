@@ -1,33 +1,25 @@
 {
-  "updated": "2026-12-05T18:10:00+02:00",
+  "updated": "2026-12-06T10:15:00+02:00",
   "headline": {
     "date": "2026-12-05",
-    "title": "Ziua meciului: Frosinone – Inter, de la 19:00",
-    "text": "Interul, pe locul 3 cu 32 de puncte, joacă pe terenul surprizei sezonului, Frosinone, care a câștigat ultimele șase meciuri de acasă. Pentru prima dată în 51 de zile, Chivu are la dispoziție toți cei patru atacanți, după revenirea lui Bonny; lipsesc doar Çalhanoğlu și Bastoni. Miercuri urmează Borussia Dortmund – Inter în Champions League.",
+    "title": "Frosinone – Inter 4–4: revenire de la 1–4, dublă Pio Esposito",
+    "text": "Interul a fost condus cu 4–1 la pauză după greșeli în apărare, dar a smuls un punct la Frosinone prin golurile lui Pio Esposito (două) și Luis Henrique, ultimele două în minutele 90 și 90+1. Este al doilea 4–4 al Interului în ultimele trei etape. Miercuri urmează Borussia Dortmund – Inter, ultima etapă a fazei ligii înaintea pauzei.",
     "sources": [
       [
+        "Inter.it",
+        "https://www.inter.it/it/notizie/frosinone-inter-serie-a-2026-27"
+      ],
+      [
         "Sky Sport",
-        "https://sport.sky.it/calcio/serie-a/2026/12/04/frosinone-inter-probabili-formazioni-14-giornata"
+        "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/frosinone-inter/risultato-gol"
       ],
       [
-        "FC Inter News",
-        "https://www.fcinternews.it/focus/inter-chivu-bonny-rientro-attacco-1024690"
-      ],
-      [
-        "FC Inter 1908",
-        "https://www.fcinter1908.it/ultimora/fcin1908-inter-chivu-ritrova-due-pedine-per-frosinone-calhanoglu-e-bastoni/"
+        "Lega Serie A",
+        "https://www.legaseriea.it/serie-a/match/abb8f480846447f4be6d6e6150186077/frosinone-vs-inter"
       ]
     ]
   },
   "fixtures": [
-    {
-      "date": "2026-12-05",
-      "time": "19:00",
-      "comp": "sa",
-      "round": "Etapa 14",
-      "home": "Frosinone",
-      "away": "Inter"
-    },
     {
       "date": "2026-12-09",
       "time": "22:00",
@@ -86,6 +78,16 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-05",
+      "comp": "sa",
+      "round": "Etapa 14",
+      "home": "Frosinone",
+      "away": "Inter",
+      "hs": 4,
+      "as": 4,
+      "scorers": "Thuram 9', Pio Esposito 73', 90'+1', Luis Henrique 90'"
+    },
     {
       "date": "2026-12-01",
       "comp": "ci",
@@ -393,6 +395,46 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-05",
+      "cat": "meci",
+      "title": "Frosinone – Inter 4–4: de la 1–4 la egal, cu două goluri în ultimele minute",
+      "text": "Thuram a deschis scorul în minutul 9, dar Frosinone a marcat de patru ori până la pauză (Ghedjemis, Oyono, Bobcek, Zerbin). În repriza a doua, Pio Esposito a redus din handicap, apoi Luis Henrique (90') și din nou Esposito (90'+1) au adus egalarea. Interul ajunge la 33 de puncte.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://www.inter.it/it/notizie/frosinone-inter-serie-a-2026-27"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/frosinone-inter/risultato-gol"
+        ],
+        [
+          "Lega Serie A",
+          "https://www.legaseriea.it/serie-a/match/abb8f480846447f4be6d6e6150186077/frosinone-vs-inter"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "cat": "antrenor",
+      "title": "Chivu după 4–4: „Avem defecte, dar nu suntem prezumțioși”",
+      "text": "Antrenorul a vorbit de un meci „cu două fețe” și a recunoscut că trei dintre golurile Frosinonei au venit din greșelile Interului. A respins acuzațiile de aroganță, a lăudat reacția din vestiar și i-a cerut lui Pio Esposito să marcheze și mai mult.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/05/chivu-frosinone-inter-intervista-video"
+        ],
+        [
+          "Corriere dello Sport",
+          "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/05-153069051/chivu_difende_l_inter_noi_presuntuosi_si_sta_esagerando_c_chi_sta_peggio_di_noi_"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/frosinone-inter-chivu-post-partita-14a-giornata-serie-a-news-500335"
+        ]
+      ]
+    },
     {
       "date": "2026-12-05",
       "cat": "meci",
@@ -744,42 +786,6 @@
           "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/26-152856120/carlos_augusto_rinnova_con_l_inter_ripagher_la_fiducia_i_dettagli_dell_accordo"
         ]
       ]
-    },
-    {
-      "date": "2026-11-26",
-      "cat": "accidentare",
-      "title": "Bastoni, ieșit cu dureri la cvadriceps; Chivu exclude o leziune",
-      "text": "Fundașul a cerut schimbarea în minutul 40 al meciului cu Stuttgart, din cauza unei dureri la cvadricepsul coapsei stângi, și a fost înlocuit de Dimarco. Chivu a spus că nu crede într-o leziune și că e vorba de o întărire musculară; investigațiile vor clarifica situația înaintea meciului cu Genoa.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/champions-league/2026/11/25/inter-bastoni-infortunio-stoccarda-news"
-        ],
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/focus/stop-bastoni-domani-esami-capire-entita-infortunio-1024095"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/partite/conferenze-stampa/chivu-bastoni-rigore/"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "cat": "meci",
-      "title": "Champions League: Interul urcă pe locul 12, la un punct de primele opt",
-      "text": "După 2–0 cu Stuttgart, nerazzurrii au 9 puncte după cinci etape ale fazei ligii. Real Madrid conduce cu 15 puncte, singura echipă cu punctaj maxim, urmată de Paris Saint-Germain, cu 13. Următorul meci european: Borussia Dortmund – Inter, pe 9 decembrie.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/champions-league/2026/11/24/champions-league-2026-2027-classifica-5-giornata"
-        ],
-        [
-          "Inter.it",
-          "https://www.inter.it/it/notizie/classifica-league-phase-inter-calendario-champions-league-26-27"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -807,11 +813,6 @@
       "player": "Piotr Zieliński",
       "status": "back",
       "note": "Durere la picior; a ratat Stuttgart (25 nov). S-a întors în grup pe 27 noiembrie și e disponibil pentru Genoa."
-    },
-    {
-      "player": "Luis Henrique",
-      "status": "back",
-      "note": "Problemă la adductorul stâng din 25 octombrie; s-a întors în grup pe 13 noiembrie."
     },
     {
       "player": "John Stones",
