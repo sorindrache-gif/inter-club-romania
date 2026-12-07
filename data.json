@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:10:00+02:00",
+  "updated": "2026-12-07T18:10:00+02:00",
   "headline": {
     "date": "2026-12-05",
     "title": "Frosinone – Inter 4–4: revenire de la 1–4, dublă Pio Esposito",
@@ -397,6 +397,26 @@
   "news": [
     {
       "date": "2026-12-07",
+      "cat": "accidentare",
+      "title": "Carlos Augusto ratează meciul de la Dortmund; Bisseck revine în grup",
+      "text": "Carlos Augusto are o ușoară întindere la soleus, la piciorul drept, și nu va face deplasarea la Dortmund. Potrivit Sky Sport, va fi reevaluat săptămâna viitoare, cu ținta de a reveni pentru Supercoppa cu Lazio, pe 22 decembrie. În schimb, Bisseck a trecut peste problema la gleznă și s-a antrenat cu grupul, fiind disponibil pentru meciul de miercuri.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/champions-league/2026/12/07/carlos-augusto-infortunio-inter-news"
+        ],
+        [
+          "FC Inter News (Sky)",
+          "https://www.fcinternews.it/in-primo-piano/i-sky-i-bisseck-gruppo-carlos-ko-verra-rivalutato-settimana-prossima-1024938"
+        ],
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/news/infortuni/inter-bisseck-augusto/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "cat": "transfer",
       "title": "Presa: Interul caută un fundaș în ianuarie, dar lista impune o excludere",
       "text": "După golurile primite la Frosinone, Gazzetta dello Sport scrie că apărarea Interului are nevoie de o întărire în ianuarie. Același ziar notează că orice nou venit ar obliga clubul să excludă un jucător din lista pentru Serie A. Corriere dello Sport subliniază că Interul are cea mai slabă apărare din campionat în primele 15 minute de joc.",
@@ -770,26 +790,6 @@
           "https://www.fcinternews.it/focus/inter-genoa-probabile-formazione-1024210"
         ]
       ]
-    },
-    {
-      "date": "2026-11-27",
-      "cat": "accidentare",
-      "title": "Oficial: Bastoni, întindere la cvadriceps; aproximativ trei săptămâni de pauză",
-      "text": "Investigațiile de la Humanitas au arătat un „risentimento” la cvadricepsul coapsei stângi, a anunțat Interul. Fundașul ar urma să lipsească circa trei săptămâni, cu ținta de a reveni la Lecce – Inter (18 decembrie) sau în Supercupa cu Lazio (22 decembrie).",
-      "sources": [
-        [
-          "Inter.it",
-          "https://inter.it/it/notizie/condizioni-infortunio-alessandro-bastoni-novembre-2026"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/11/27/bastoni-inter-infortunio-news"
-        ],
-        [
-          "Gianluca Di Marzio",
-          "https://www.gianlucadimarzio.com/news-calcio/inter-esito-esami-bastoni-tempi-recupero-500000"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -804,9 +804,14 @@
       "note": "Întindere la cvadricepsul coapsei stângi (oficial, 27 nov). Circa trei săptămâni; țintă: Lecce (18 dec) sau Supercupa cu Lazio (22 dec)."
     },
     {
+      "player": "Carlos Augusto",
+      "status": "out",
+      "note": "Ușoară întindere la soleus, piciorul drept (7 dec); ratează Dortmund (9 dec), va fi reevaluat săptămâna viitoare. Ținta: Supercoppa, 22 dec."
+    },
+    {
       "player": "Yann Bisseck",
-      "status": "doubt",
-      "note": "Disconfort la gleznă; a ratat meciul de la Frosinone (5 dec) și s-a antrenat separat. FC Inter News anunță revenirea în grup înaintea meciului de la Dortmund (9 dec); convocarea nu e încă confirmată."
+      "status": "back",
+      "note": "S-a refăcut după problema la gleznă și s-a antrenat cu grupul pe 7 dec; disponibil pentru Dortmund."
     },
     {
       "player": "Ange-Yoan Bonny",
