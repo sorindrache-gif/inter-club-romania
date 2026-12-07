@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:10:00+02:00",
+  "updated": "2026-12-07T10:10:00+02:00",
   "headline": {
     "date": "2026-12-05",
     "title": "Frosinone – Inter 4–4: revenire de la 1–4, dublă Pio Esposito",
@@ -396,6 +396,26 @@
   },
   "news": [
     {
+      "date": "2026-12-07",
+      "cat": "transfer",
+      "title": "Presa: Interul caută un fundaș în ianuarie, dar lista impune o excludere",
+      "text": "După golurile primite la Frosinone, Gazzetta dello Sport scrie că apărarea Interului are nevoie de o întărire în ianuarie. Același ziar notează că orice nou venit ar obliga clubul să excludă un jucător din lista pentru Serie A. Corriere dello Sport subliniază că Interul are cea mai slabă apărare din campionat în primele 15 minute de joc.",
+      "sources": [
+        [
+          "FC Inter News (Gazzetta dello Sport)",
+          "https://www.fcinternews.it/focus/i-gds-i-questione-liste-arrivo-preventivato-taglio-1024893"
+        ],
+        [
+          "FC Inter 1908 (Gazzetta dello Sport)",
+          "https://www.fcinter1908.it/news/rassegna-stampa/gds-inter-2-ex-mancano-come-aria-chivu-2-problemi-difesa-gennaio/"
+        ],
+        [
+          "FC Inter 1908 (Corriere dello Sport)",
+          "https://www.fcinter1908.it/news/rassegna-stampa/corsport-inter-partenze-da-incubo-peggior-difesa-nei-primi-15-chivu-sotto-accusa/"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-06",
       "cat": "accidentare",
       "title": "Bisseck, problemă la gleznă: ținta este meciul de la Dortmund",
@@ -770,18 +790,6 @@
           "https://www.gianlucadimarzio.com/news-calcio/inter-esito-esami-bastoni-tempi-recupero-500000"
         ]
       ]
-    },
-    {
-      "date": "2026-11-27",
-      "cat": "antrenament",
-      "title": "Sky: Zieliński revine în grup și e disponibil cu Genoa; Bastoni lipsește",
-      "text": "Mijlocașul polonez s-a antrenat din nou cu echipa și va fi la dispoziția lui Chivu sâmbătă, pe San Siro. Bastoni nu va juca; investigațiile făcute vineri vor arăta cât de serioasă e problema la cvadriceps.",
-      "sources": [
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/in-primo-piano/i-sky-i-inter-genoa-buone-notizie-chivu-zielinski-tornato-1024164"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -798,7 +806,7 @@
     {
       "player": "Yann Bisseck",
       "status": "doubt",
-      "note": "Disconfort la gleznă; a ratat meciul de la Frosinone (5 dec). Problema nu pare gravă, iar ținta este Borussia Dortmund – Inter (9 dec), potrivit Sky Sport și Corriere dello Sport."
+      "note": "Disconfort la gleznă; a ratat meciul de la Frosinone (5 dec) și s-a antrenat separat. FC Inter News anunță revenirea în grup înaintea meciului de la Dortmund (9 dec); convocarea nu e încă confirmată."
     },
     {
       "player": "Ange-Yoan Bonny",
@@ -837,7 +845,7 @@
     },
     {
       "title": "Un fundaș central în ianuarie",
-      "text": "Sky Sport anticipează cel puțin o mutare în ianuarie, cel mai probabil în apărare; depinde și de situația lui Stones.",
+      "text": "Sky Sport anticipează cel puțin o mutare în ianuarie, cel mai probabil în apărare. După 4–4 de la Frosinone, și Gazzetta dello Sport consideră necesar un fundaș central în ianuarie; o nouă sosire ar impune o excludere din lista pentru campionat.",
       "level": 2,
       "source": "https://www.fcinter1908.it/calciomercato/mercato-inter/sky-inter-fara-mercato-gennaio/"
     },
