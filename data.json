@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:10:00+02:00",
+  "updated": "2026-12-08T10:10:00+02:00",
   "headline": {
     "date": "2026-12-05",
     "title": "Frosinone – Inter 4–4: revenire de la 1–4, dublă Pio Esposito",
@@ -280,11 +280,11 @@
     }
   ],
   "table": {
-    "after": 13,
+    "after": 14,
     "rows": [
       {
         "team": "Lazio",
-        "pts": 35
+        "pts": 36
       },
       {
         "team": "Roma",
@@ -292,11 +292,11 @@
       },
       {
         "team": "Inter",
-        "pts": 32
+        "pts": 33
       },
       {
         "team": "Milan",
-        "pts": 30
+        "pts": 33
       },
       {
         "team": "Como",
@@ -304,50 +304,54 @@
       },
       {
         "team": "Frosinone",
-        "pts": 23
+        "pts": 24
       },
       {
         "team": "Juventus",
-        "pts": 21
+        "pts": 24
+      },
+      {
+        "team": "Bologna",
+        "pts": 22
       },
       {
         "team": "Napoli",
         "pts": 19
       },
       {
-        "team": "Bologna",
+        "team": "Atalanta",
         "pts": 19
       },
       {
-        "team": "Atalanta",
-        "pts": 18
+        "team": "Genoa",
+        "pts": 17
       },
       {
         "team": "Cagliari",
         "pts": 16
       },
       {
-        "team": "Genoa",
-        "pts": 16
-      },
-      {
         "team": "Torino",
-        "pts": 14
+        "pts": 15
       },
       {
         "team": "Monza",
-        "pts": 10
+        "pts": 13
       },
       {
         "team": "Lecce",
+        "pts": 13
+      },
+      {
+        "team": "Fiorentina",
+        "pts": 12
+      },
+      {
+        "team": "Venezia",
         "pts": 10
       },
       {
         "team": "Udinese",
-        "pts": 9
-      },
-      {
-        "team": "Fiorentina",
         "pts": 9
       },
       {
@@ -357,10 +361,6 @@
       {
         "team": "Parma",
         "pts": 8
-      },
-      {
-        "team": "Venezia",
-        "pts": 7
       }
     ]
   },
@@ -395,6 +395,22 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-08",
+      "cat": "meci",
+      "title": "Spre Borussia Dortmund – Inter: duel direct pentru primele opt locuri",
+      "text": "Miercuri, de la 22:00 (ora României), Interul joacă la Dortmund în etapa a 6-a a fazei ligii din Champions League. Borussia are 10 puncte, cu unul mai mult decât Interul. Analiza clubului arată că germanii au primit trei din cele șase goluri europene din faze fixe; la Inter lipsesc Bastoni, Çalhanoğlu și Carlos Augusto, iar Bisseck a revenit în grup.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://www.inter.it/it/notizie/borussia-dortmund-inter-analisi-avversario-champions-league-2026-27"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/champions-league/2026/12/07/carlos-augusto-infortunio-inter-news"
+        ]
+      ]
+    },
     {
       "date": "2026-12-07",
       "cat": "accidentare",
@@ -768,26 +784,6 @@
         [
           "Calciomercato",
           "https://www.calciomercato.com/notizie/inter-chivu-siamo-sempre-la-squadra-da-battere-e-dobbiamo-essere-all-altezza-sappiamo-quanto-vale-provedel/blt81ababe9b735fddc"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "cat": "meci",
-      "title": "Inter – Genoa: Lautaro, spre primul meci ca titular după accidentare",
-      "text": "Sky Sport, Gianluca Di Marzio și Gazzetta îl văd pe Lautaro titular, alături de Thuram, favorit în fața lui Pio Esposito. Provedel ar urma să apere în locul lui Martínez, iar în apărare, fără Bastoni, ar juca Bisseck, Akanji și Carlos Augusto.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/11/27/inter-genoa-probabili-formazioni-13-giornata"
-        ],
-        [
-          "Gianluca Di Marzio",
-          "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-genoa-serie-a-news-500012"
-        ],
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/focus/inter-genoa-probabile-formazione-1024210"
         ]
       ]
     }
