@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:10:00+02:00",
+  "updated": "2026-12-09T18:10:00+02:00",
   "headline": {
     "date": "2026-12-05",
     "title": "Frosinone – Inter 4–4: revenire de la 1–4, dublă Pio Esposito",
@@ -397,6 +397,22 @@
   "news": [
     {
       "date": "2026-12-09",
+      "cat": "meci",
+      "title": "Dortmund – Inter, formula probabilă: Pio Esposito alături de Lautaro, Martínez în poartă",
+      "text": "Potrivit Sky Sport și Gianluca Di Marzio, Chivu ar urma să aleagă un 3-5-2 cu Josep Martínez în poartă, Pavard, Akanji și Bisseck în apărare, iar în atac pe Lautaro și Pio Esposito, Thuram pornind de pe bancă. Meciul începe la 22:00, ora României; echipele oficiale vor fi anunțate cu o oră înainte.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/champions-league/2026/12/08/b-dortmund-inter-probabili-formazioni-6-giornata"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-borussia-dortmund-champions-league-9-dicembre-2026-500487"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-09",
       "cat": "antrenor",
       "title": "Chivu, înainte de Dortmund: „Am înțeles ce trebuie să facem ca să primim mai puține goluri”",
       "text": "La conferința de presă de la Dortmund, Chivu a spus că echipa a înțeles ce trebuie schimbat în faza defensivă și a amintit cele nouă meciuri fără gol primit din acest sezon. Pentru meciul din această seară, Bastoni, Çalhanoğlu și Carlos Augusto lipsesc, Bisseck a revenit, iar din echipa Under 23 au fost convocați Leonardo Bovio și Francesco Stante.",
@@ -764,26 +780,6 @@
         [
           "FC Inter 1908",
           "https://www.fcinter1908.it/ultimora/calhanoglu-sucic-stankovic-barella-chivu/"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "cat": "meci",
-      "title": "Inter – Genoa 4–0: Lautaro deschide scorul, dublă Thuram",
-      "text": "Lautaro, titular pentru prima dată după accidentare, a marcat la pasa lui Diouf, Thuram a punctat în minutele 40 și 54, iar Sučić a transformat un penalty în prelungirile primei reprize. Provedel, titular în poartă, a salvat de două ori în fața lui Osmajic la 0–0. Interul urcă la 32 de puncte.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://inter.it/it/notizie/inter-genoa-serie-a-2026-27"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/inter-genoa/risultato-gol"
-        ],
-        [
-          "Sofascore",
-          "https://www.sofascore.com/it/news/inter-4-0-genoa-thuram-segna-due-gol-nellinter-che-trasforma-in-rete-ogni-tiro-in-porta"
         ]
       ]
     }
