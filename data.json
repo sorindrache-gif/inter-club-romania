@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:05:00+02:00",
+  "updated": "2026-12-09T10:10:00+02:00",
   "headline": {
     "date": "2026-12-05",
     "title": "Frosinone – Inter 4–4: revenire de la 1–4, dublă Pio Esposito",
@@ -396,6 +396,26 @@
   },
   "news": [
     {
+      "date": "2026-12-09",
+      "cat": "antrenor",
+      "title": "Chivu, înainte de Dortmund: „Am înțeles ce trebuie să facem ca să primim mai puține goluri”",
+      "text": "La conferința de presă de la Dortmund, Chivu a spus că echipa a înțeles ce trebuie schimbat în faza defensivă și a amintit cele nouă meciuri fără gol primit din acest sezon. Pentru meciul din această seară, Bastoni, Çalhanoğlu și Carlos Augusto lipsesc, Bisseck a revenit, iar din echipa Under 23 au fost convocați Leonardo Bovio și Francesco Stante.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/champions-league/2026/12/08/borussia-dortmund-inter-chivu-conferenza-video"
+        ],
+        [
+          "FC Inter 1908",
+          "https://fcinter1908.it/news/interviste/chivu-cali-tensione-dortmund-assenze-clean-sheet"
+        ],
+        [
+          "FC Inter 1908 – convocați",
+          "https://www.fcinter1908.it/champions-league/dortmund-inter-chivu-convocati-bovio-stante/"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-08",
       "cat": "meci",
       "title": "Spre Borussia Dortmund – Inter: germanii au un punct în plus în faza ligii",
@@ -764,26 +784,6 @@
         [
           "Sofascore",
           "https://www.sofascore.com/it/news/inter-4-0-genoa-thuram-segna-due-gol-nellinter-che-trasforma-in-rete-ogni-tiro-in-porta"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "cat": "antrenor",
-      "title": "Chivu după 4–0: „Suntem mereu echipa care trebuie învinsă”",
-      "text": "Antrenorul a lăudat abordarea și atitudinea echipei și a spus că trebuie construit pe ce funcționează. A avut cuvinte bune pentru Provedel și pentru Sučić, care l-a impresionat prin încredere și libertatea mentală.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/11/28/inter-genoa-chivu-intervista-video"
-        ],
-        [
-          "Corriere dello Sport",
-          "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/11/28-152911772/chivu_applaude_l_inter_ritrovata_contro_il_genoa_non_era_facile_importante_rialzare_la_testa"
-        ],
-        [
-          "Calciomercato",
-          "https://www.calciomercato.com/notizie/inter-chivu-siamo-sempre-la-squadra-da-battere-e-dobbiamo-essere-all-altezza-sappiamo-quanto-vale-provedel/blt81ababe9b735fddc"
         ]
       ]
     }
