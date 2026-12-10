@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:15:00+02:00",
+  "updated": "2026-12-10T18:10:00+02:00",
   "headline": {
     "date": "2026-12-09",
     "title": "Borussia Dortmund – Inter 2–1: gol primit în minutul 95",
@@ -429,6 +429,22 @@
   "news": [
     {
       "date": "2026-12-10",
+      "cat": "accidentare",
+      "title": "Thuram și Zieliński, accidentați la Dortmund: ambii, spre absență cu Torino",
+      "text": "Thuram a cerut schimbarea în repriza a doua după o problemă la flexorii coapsei, iar gravitatea va fi stabilită în urma investigațiilor. Zieliński a ieșit încă din prima repriză, din cauza durerii la piciorul stâng, o problemă mai veche. Potrivit Sky Sport, prezența lor cu Torino, duminică, este aproape imposibilă; pentru Zieliński există optimism prudent în vederea meciului de la Lecce.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/10/thuram-zielinski-infortunio-news-inter"
+        ],
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/news/infortuni/inter-infortunati-thuram-punto/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-10",
       "cat": "meci",
       "title": "După Dortmund, calificarea directă în optimi devine dificilă",
       "text": "Cu 9 puncte după șase etape, Interul e pe locul 13, la două puncte de locul 8 (Sporting CP, 11). Sky Sport scrie că intrarea în primele opt devine foarte dificilă, iar Gazzetta dello Sport notează că nici două victorii cu Liverpool și Slovan Bratislava, în ianuarie, s-ar putea să nu ajungă pentru a evita play-off-ul.",
@@ -794,26 +810,6 @@
           "https://www.sofascore.com/news/lecce-1-2-atalanta-zalewski-sets-up-a-win-in-six-minutes"
         ]
       ]
-    },
-    {
-      "date": "2026-11-30",
-      "cat": "meci",
-      "title": "Inter – Genoa în Cupa Italiei: Stones, Stanković și Jones, spre titularizare",
-      "text": "Sky Sport anticipează patru schimbări pentru optimile de marți: Stones revine în centrul apărării, Stanković ar juca regizor, Jones mezzală, iar Luis Henrique ar putea primi o nouă șansă în stânga. În atac, Lautaro și Pio Esposito sunt favoriți. Bastoni și Çalhanoğlu lucrează separat, iar Bonny rămâne indisponibil.",
-      "sources": [
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/focus/i-sky-i-inter-genoa-possibili-scelte-formazione-chivu-1024402"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/news/infortuni/sky-chivu-prepara-4-novita-dal-1-in-coppa-italia-notizie-su-bastoni-calhanoglu-novita-bonny/"
-        ],
-        [
-          "Inter.it",
-          "https://www.inter.it/en/news/training-inter-30-november-2026"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -833,6 +829,16 @@
       "note": "Ușoară întindere la soleus, piciorul drept (7 dec); ratează Dortmund (9 dec), va fi reevaluat săptămâna viitoare. Ținta: Supercoppa, 22 dec."
     },
     {
+      "player": "Marcus Thuram",
+      "status": "out",
+      "note": "Problemă musculară la flexorii coapsei, la Dortmund (9 dec); gravitatea urmează să fie stabilită prin investigații. Sky Sport consideră aproape imposibilă prezența cu Torino (13 dec)."
+    },
+    {
+      "player": "Piotr Zieliński",
+      "status": "out",
+      "note": "Durerea la piciorul stâng a revenit la Dortmund (9 dec), unde a fost înlocuit în prima repriză. Aproape sigur absent cu Torino; optimism prudent pentru Lecce (18 dec)."
+    },
+    {
       "player": "Yann Bisseck",
       "status": "back",
       "note": "S-a refăcut după problema la gleznă și s-a antrenat cu grupul pe 7 dec; disponibil pentru Dortmund."
@@ -841,11 +847,6 @@
       "player": "Ange-Yoan Bonny",
       "status": "back",
       "note": "Problemă la flexorii coapsei drepte din 8 noiembrie. S-a antrenat complet cu grupul pe 3 decembrie și e disponibil pentru Frosinone."
-    },
-    {
-      "player": "Piotr Zieliński",
-      "status": "back",
-      "note": "Durere la picior; a ratat Stuttgart (25 nov). S-a întors în grup pe 27 noiembrie și e disponibil pentru Genoa."
     },
     {
       "player": "John Stones",
