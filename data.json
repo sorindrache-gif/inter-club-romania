@@ -1,33 +1,25 @@
 {
-  "updated": "2026-12-09T18:10:00+02:00",
+  "updated": "2026-12-10T10:15:00+02:00",
   "headline": {
-    "date": "2026-12-05",
-    "title": "Frosinone – Inter 4–4: revenire de la 1–4, dublă Pio Esposito",
-    "text": "Interul a fost condus cu 4–1 la pauză după greșeli în apărare, dar a smuls un punct la Frosinone prin golurile lui Pio Esposito (două) și Luis Henrique, ultimele două în minutele 90 și 90+1. Este al doilea 4–4 al Interului în ultimele trei etape. Miercuri urmează Borussia Dortmund – Inter, în etapa a 6-a a fazei ligii din Champions League.",
+    "date": "2026-12-09",
+    "title": "Borussia Dortmund – Inter 2–1: gol primit în minutul 95",
+    "text": "Dimarco a deschis scorul în minutul 44, dar Guirassy a egalat din penalty (63'), iar Beier a decis meciul în prelungiri (90'+5). Interul rămâne la 9 puncte și coboară pe locul 13 în faza ligii, cu două meciuri de jucat în ianuarie, cu Liverpool și Slovan Bratislava. Duminică urmează Inter – Torino, în etapa a 15-a din Serie A.",
     "sources": [
       [
         "Inter.it",
-        "https://www.inter.it/it/notizie/frosinone-inter-serie-a-2026-27"
+        "https://www.inter.it/it/notizie/borussia-dortmund-inter-champions-league-2026-27"
       ],
       [
         "Sky Sport",
-        "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/frosinone-inter/risultato-gol"
+        "https://sport.sky.it/calcio/champions-league/partite/2026/giornata-6/borussia-dortmund-inter/risultato-gol"
       ],
       [
-        "Lega Serie A",
-        "https://www.legaseriea.it/serie-a/match/abb8f480846447f4be6d6e6150186077/frosinone-vs-inter"
+        "ESPN",
+        "https://www.espn.com/soccer/match/_/gameId/401915368/internazionale-borussia-dortmund"
       ]
     ]
   },
   "fixtures": [
-    {
-      "date": "2026-12-09",
-      "time": "22:00",
-      "comp": "ucl",
-      "round": "Faza ligii, etapa 6",
-      "home": "Borussia Dortmund",
-      "away": "Inter"
-    },
     {
       "date": "2026-12-13",
       "time": "16:00",
@@ -78,6 +70,16 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-09",
+      "comp": "ucl",
+      "round": "Faza ligii, etapa 6",
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "hs": 2,
+      "as": 1,
+      "scorers": "Dimarco 44'"
+    },
     {
       "date": "2026-12-05",
       "comp": "sa",
@@ -365,36 +367,106 @@
     ]
   },
   "ucl": {
-    "played": 5,
+    "played": 6,
     "w": 3,
     "d": 0,
-    "l": 2,
-    "gf": 10,
-    "ga": 6,
+    "l": 3,
+    "gf": 11,
+    "ga": 8,
     "pts": 9,
-    "pos": 12
+    "pos": 13
   },
   "ucl_table": {
-    "after": 5,
+    "after": 6,
     "rows": [
       {
         "pos": 1,
         "team": "Real Madrid",
-        "pts": 15
+        "pts": 18
       },
       {
         "pos": 2,
+        "team": "Barcelona",
+        "pts": 15
+      },
+      {
+        "pos": 3,
         "team": "Paris Saint-Germain",
+        "pts": 14
+      },
+      {
+        "pos": 4,
+        "team": "Como",
         "pts": 13
       },
       {
-        "pos": 12,
+        "pos": 5,
+        "team": "Real Betis",
+        "pts": 13
+      },
+      {
+        "pos": 6,
+        "team": "Borussia Dortmund",
+        "pts": 13
+      },
+      {
+        "pos": 7,
+        "team": "Liverpool",
+        "pts": 12
+      },
+      {
+        "pos": 8,
+        "team": "Sporting CP",
+        "pts": 11
+      },
+      {
+        "pos": 13,
         "team": "Inter",
         "pts": 9
       }
     ]
   },
   "news": [
+    {
+      "date": "2026-12-10",
+      "cat": "meci",
+      "title": "După Dortmund, calificarea directă în optimi devine dificilă",
+      "text": "Cu 9 puncte după șase etape, Interul e pe locul 13, la două puncte de locul 8 (Sporting CP, 11). Sky Sport scrie că intrarea în primele opt devine foarte dificilă, iar Gazzetta dello Sport notează că nici două victorii cu Liverpool și Slovan Bratislava, în ianuarie, s-ar putea să nu ajungă pentru a evita play-off-ul.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/champions-league/2026/12/08/champions-league-2026-2027-classifica-6-giornata"
+        ],
+        [
+          "FC Inter News (Gazzetta dello Sport)",
+          "https://www.fcinternews.it/focus/i-gds-i-solita-disattenzione-costa-carissimo-ottavi-lontani-1025138"
+        ],
+        [
+          "UEFA",
+          "https://www.uefa.com/uefachampionsleague/standings/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "meci",
+      "title": "Borussia Dortmund – Inter 2–1: Beier decide meciul în minutul 95",
+      "text": "Dimarco a deschis scorul la final de primă repriză, însă Guirassy a egalat din penalty în minutul 63, iar Beier a marcat golul victoriei în prelungiri, după o centrare a lui Fábio Silva. Interul rămâne la 9 puncte, pe locul 13 în faza ligii, iar Dortmund urcă pe locul 6.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://www.inter.it/it/notizie/borussia-dortmund-inter-champions-league-2026-27"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/champions-league/partite/2026/giornata-6/borussia-dortmund-inter/risultato-gol"
+        ],
+        [
+          "ESPN",
+          "https://www.espn.com/soccer/match/_/gameId/401915368/internazionale-borussia-dortmund"
+        ]
+      ]
+    },
     {
       "date": "2026-12-09",
       "cat": "meci",
@@ -740,46 +812,6 @@
         [
           "Inter.it",
           "https://www.inter.it/en/news/training-inter-30-november-2026"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "cat": "meci",
-      "title": "Roma învinge Monza cu 4–0 și trece din nou în fața Interului",
-      "text": "Giallorossii urcă la 33 de puncte, cu unul peste Inter (32), care rămâne pe locul 3, la trei puncte de liderul Lazio. Tot duminică, Como a învins Juventus cu 3–0. Etapa 13 se încheie luni seară cu Cagliari – Milan.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/calendario-risultati"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/como-juventus/risultato-gol"
-        ],
-        [
-          "Lega Serie A",
-          "https://www.legaseriea.it/serie-a/news/cagliari-milan-cala-il-sipario-sulla-13a-giornata"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "cat": "meci",
-      "title": "Lazio câștigă la Torino; marți, Inter – Genoa în optimile Cupei Italiei",
-      "text": "Liderul a învins Torino cu 2–1 și are 35 de puncte, cu trei mai mult decât Interul, care a trecut provizoriu în fața Romei. Marți, de la 22:00, nerazzurrii o reîntâlnesc pe Genoa în optimile Cupei Italiei; Gazzetta anticipează multe schimbări, cu Stanković regizor și o posibilă șansă ca titular pentru tânărul atacant Lavelli.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/torino-lazio/video-highlights"
-        ],
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/rassegna/i-gds-i-inter-coppa-italia-provare-lavelli-1-1024304"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/ultimora/calhanoglu-sucic-stankovic-barella-chivu/"
         ]
       ]
     }
