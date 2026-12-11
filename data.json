@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:10:00+02:00",
+  "updated": "2026-12-11T18:10:00+02:00",
   "headline": {
     "date": "2026-12-09",
     "title": "Borussia Dortmund – Inter 2–1: gol primit în minutul 95",
@@ -428,6 +428,26 @@
   },
   "news": [
     {
+      "date": "2026-12-11",
+      "cat": "accidentare",
+      "title": "Thuram, investigații fără motive de îngrijorare: Interul nu va da comunicat",
+      "text": "Marcus Thuram a efectuat investigațiile la flexorii coapsei, iar potrivit Sky Sport rezultatele nu arată nimic deosebit de îngrijorător, motiv pentru care clubul nu va emite un comunicat. Gestionarea atacantului revine lui Chivu: francezul ar urma să se odihnească duminică, cu Torino, în perspectiva meciului de la Lecce și a Supercoppei cu Lazio, din 22 decembrie.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/11/thuram-infortunio-inter-news"
+        ],
+        [
+          "FC Inter News",
+          "https://www.fcinternews.it/in-primo-piano/esami-thuram-inter-comunicati-gestione-mani-chivu-1025245"
+        ],
+        [
+          "FC Inter 1908 (Sky)",
+          "https://www.fcinter1908.it/news/infortuni/sky-thuram-esami-fatti-nessun-comunicato-ecco-perche-e-zielinski/"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-10",
       "cat": "accidentare",
       "title": "Thuram și Zieliński, accidentați la Dortmund: ambii, spre absență cu Torino",
@@ -790,26 +810,6 @@
           "https://www.fcinter1908.it/partite/conferenze-stampa/inter-genoa-coppa-italia-chivu-post-partita/"
         ]
       ]
-    },
-    {
-      "date": "2026-11-30",
-      "cat": "meci",
-      "title": "Clasamentul după etapa 13: Interul rămâne pe 3, la trei puncte de Lazio",
-      "text": "Lazio (35) și Roma (33) au câștigat și ele, iar Interul are 32 de puncte după 4–0 cu Genoa. Milan a urcat la 30 după 1–0 la Cagliari, prin golul lui Rabiot, iar Como are 29 după 3–0 cu Juventus.",
-      "sources": [
-        [
-          "ESPN",
-          "https://www.espn.com/soccer/standings/_/league/ita.1"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/cagliari-milan/risultato-gol"
-        ],
-        [
-          "Sofascore",
-          "https://www.sofascore.com/news/lecce-1-2-atalanta-zalewski-sets-up-a-win-in-six-minutes"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -831,7 +831,7 @@
     {
       "player": "Marcus Thuram",
       "status": "out",
-      "note": "Problemă la flexorii coapsei, la Dortmund (9 dec). Sky Sport confirmă absența cu Torino (13 dec); investigațiile sunt programate pe 11 dec, iar durata pauzei nu e încă cunoscută."
+      "note": "Fastidiu la flexorii coapsei drepte, la Dortmund (9 dec). Investigațiile din 11 dec nu au arătat nimic îngrijorător, potrivit Sky Sport; clubul nu emite comunicat. Spre odihnă cu Torino (13 dec), cu țintele Lecce (18 dec) și Supercoppa (22 dec)."
     },
     {
       "player": "Piotr Zieliński",
