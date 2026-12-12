@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:10:00+02:00",
+  "updated": "2026-12-12T18:15:00+02:00",
   "headline": {
     "date": "2026-12-09",
     "title": "Borussia Dortmund – Inter 2–1: gol primit în minutul 95",
@@ -428,6 +428,26 @@
   },
   "news": [
     {
+      "date": "2026-12-12",
+      "cat": "club",
+      "title": "Bisseck, exclus din lot pentru meciul cu Torino după un accident rutier",
+      "text": "Yann Bisseck a pierdut controlul mașinii în noaptea de vineri spre sâmbătă, la Milano, și a lovit un stâlp; a fost dus la spital pentru verificări și a scăpat doar cu contuzii ușoare. Interul a anunțat oficial că fundașul nu va fi convocat cu Torino, deoarece cele întâmplate contravin principiilor de comportament ale clubului.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/12/bisseck-inter-incidente-auto-news"
+        ],
+        [
+          "Corriere dello Sport",
+          "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/12-153240739/l_inter_punisce_bisseck_dopo_l_incidente_d_auto_non_convocato_per_il_torino_contrario_ai_principi_comportamentali"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/inter-bisseck-convocati-torino-incidente-stradale-comunicato-500627"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-11",
       "cat": "accidentare",
       "title": "Thuram, investigații fără motive de îngrijorare: Interul nu va da comunicat",
@@ -790,26 +810,6 @@
           "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/01-152977776/l_inter_batte_il_genoa_con_il_brivido_decide_pavard_provedel_para_un_rigore_al_93_chivu_vola_ai_quarti_di_coppa_italia"
         ]
       ]
-    },
-    {
-      "date": "2026-12-01",
-      "cat": "antrenor",
-      "title": "Chivu: „Provedel sau Martínez? Îi aleg pe amândoi”",
-      "text": "După calificare, Chivu a spus că echipa a tratat meciul de cupă cum trebuia, dar nu l-a închis la timp. Întrebat cine e titular în poartă, a răspuns că amândoi portarii sunt potriviți pentru Inter și că alegerile le face de la meci la meci. L-a lăudat și pe Stanković pentru implicare și energie.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/coppa-italia/2026/12/01/inter-genoa-chivu-intervista-video"
-        ],
-        [
-          "Corriere dello Sport",
-          "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/01-152975866/chivu_netto_provedel_o_martnez_non_vengo_a_dare_sentenze_in_diretta_tv_ma_sono_sicuro_"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/partite/conferenze-stampa/inter-genoa-coppa-italia-chivu-post-partita/"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -837,11 +837,6 @@
       "player": "Piotr Zieliński",
       "status": "out",
       "note": "Durerea la talpa piciorului stâng a revenit la Dortmund (9 dec); investigațiile nu au arătat leziuni, potrivit Gazzetta dello Sport. Absent cu Torino (13 dec), potrivit Sky Sport; optimism prudent pentru Lecce (18 dec)."
-    },
-    {
-      "player": "Yann Bisseck",
-      "status": "back",
-      "note": "S-a refăcut după problema la gleznă și s-a antrenat cu grupul pe 7 dec; disponibil pentru Dortmund."
     },
     {
       "player": "Ange-Yoan Bonny",
