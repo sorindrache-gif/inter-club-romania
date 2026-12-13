@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:15:00+02:00",
+  "updated": "2026-12-13T10:10:00+02:00",
   "headline": {
     "date": "2026-12-09",
     "title": "Borussia Dortmund – Inter 2–1: gol primit în minutul 95",
@@ -829,14 +829,14 @@
       "note": "Ușoară întindere la soleus, piciorul drept (7 dec); ratează Dortmund (9 dec), va fi reevaluat săptămâna viitoare. Ținta: Supercoppa, 22 dec."
     },
     {
-      "player": "Marcus Thuram",
-      "status": "out",
-      "note": "Fastidiu la flexorii coapsei drepte, la Dortmund (9 dec). Investigațiile din 11 dec nu au arătat nimic îngrijorător, potrivit Sky Sport; clubul nu emite comunicat. Spre odihnă cu Torino (13 dec), cu țintele Lecce (18 dec) și Supercoppa (22 dec)."
-    },
-    {
       "player": "Piotr Zieliński",
       "status": "out",
       "note": "Durerea la talpa piciorului stâng a revenit la Dortmund (9 dec); investigațiile nu au arătat leziuni, potrivit Gazzetta dello Sport. Absent cu Torino (13 dec), potrivit Sky Sport; optimism prudent pentru Lecce (18 dec)."
+    },
+    {
+      "player": "Marcus Thuram",
+      "status": "doubt",
+      "note": "Fastidiu la flexorii coapsei drepte la Dortmund (9 dec); investigațiile nu au arătat leziuni. Pentru Torino (13 dec) e anunțat cel mult pe bancă, potrivit FC Inter News; ținte principale: Lecce (18 dec) și Supercoppa (22 dec)."
     },
     {
       "player": "Ange-Yoan Bonny",
