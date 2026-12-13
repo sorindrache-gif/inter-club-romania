@@ -1,33 +1,25 @@
 {
-  "updated": "2026-12-13T10:10:00+02:00",
+  "updated": "2026-12-13T18:10:00+02:00",
   "headline": {
-    "date": "2026-12-09",
-    "title": "Borussia Dortmund – Inter 2–1: gol primit în minutul 95",
-    "text": "Dimarco a deschis scorul în minutul 44, dar Guirassy a egalat din penalty (63'), iar Beier a decis meciul în prelungiri (90'+5). Interul rămâne la 9 puncte și coboară pe locul 13 în faza ligii, cu două meciuri de jucat în ianuarie, cu Liverpool și Slovan Bratislava. Duminică urmează Inter – Torino, în etapa a 15-a din Serie A.",
+    "date": "2026-12-13",
+    "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
+    "text": "Torino a condus de două ori pe San Siro (Adams, Mandragora, Simeone), iar Interul a egalat prin Barella și o dublă a lui Lautaro, ultimul gol venind după eliminarea lui Comuzzo. Interul ajunge la 34 de puncte, la cinci lungimi de liderul Lazio, și a primit 11 goluri în ultimele patru etape de campionat. Vineri urmează Lecce – Inter.",
     "sources": [
       [
-        "Inter.it",
-        "https://www.inter.it/it/notizie/borussia-dortmund-inter-champions-league-2026-27"
-      ],
-      [
         "Sky Sport",
-        "https://sport.sky.it/calcio/champions-league/partite/2026/giornata-6/borussia-dortmund-inter/risultato-gol"
+        "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/inter-torino/risultato-gol"
       ],
       [
-        "ESPN",
-        "https://www.espn.com/soccer/match/_/gameId/401915368/internazionale-borussia-dortmund"
+        "Football Italia",
+        "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/"
+      ],
+      [
+        "Gianluca Di Marzio",
+        "https://www.gianlucadimarzio.com/news-calcio/inter-torino-espulsione-comuzzo-500672"
       ]
     ]
   },
   "fixtures": [
-    {
-      "date": "2026-12-13",
-      "time": "16:00",
-      "comp": "sa",
-      "round": "Etapa 15",
-      "home": "Inter",
-      "away": "Torino"
-    },
     {
       "date": "2026-12-18",
       "time": "21:45",
@@ -70,6 +62,16 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-13",
+      "comp": "sa",
+      "round": "Etapa 15",
+      "home": "Inter",
+      "away": "Torino",
+      "hs": 3,
+      "as": 3,
+      "scorers": "Barella 14', Lautaro 50', 89'"
+    },
     {
       "date": "2026-12-09",
       "comp": "ucl",
@@ -427,6 +429,26 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-12-13",
+      "cat": "meci",
+      "title": "Inter – Torino 3–3: dublă Lautaro, încă un meci cu trei goluri primite",
+      "text": "Adams a deschis scorul în minutul 8, Barella a egalat (14'), dar Mandragora a readus Torino în avantaj (29'). Lautaro a restabilit egalitatea (50'), Simeone a marcat 3–2 (60'), iar după eliminarea lui Comuzzo (84'), Lautaro a stabilit scorul final în minutul 89.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/inter-torino/risultato-gol"
+        ],
+        [
+          "Football Italia",
+          "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/inter-torino-espulsione-comuzzo-500672"
+        ]
+      ]
+    },
     {
       "date": "2026-12-12",
       "cat": "club",
@@ -788,26 +810,6 @@
         [
           "Sky Sport",
           "https://sport.sky.it/calcio/serie-a/2026/12/01/serie-a-indisponibili-infortunati-squalificati-giornata-14"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "cat": "meci",
-      "title": "Inter – Genoa 1–0 în Cupa Italiei: Pavard decide, Provedel apără un penalty în prelungiri",
-      "text": "Pavard a marcat cu capul în minutul 33, din cornerul lui Mkhitaryan, iar Provedel a apărat lovitura de pedeapsă a lui Messias în minutul 94. Deținătoarea trofeului este prima echipă calificată în sferturi, unde va întâlni câștigătoarea dintre Bologna și Palermo.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://www.inter.it/en/news/inter-genoa-coppa-italia-2026-27"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/inter-genoa/risultato-gol"
-        ],
-        [
-          "Corriere dello Sport",
-          "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/01-152977776/l_inter_batte_il_genoa_con_il_brivido_decide_pavard_provedel_para_un_rigore_al_93_chivu_vola_ai_quarti_di_coppa_italia"
         ]
       ]
     }
