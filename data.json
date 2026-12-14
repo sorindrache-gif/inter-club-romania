@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:10:00+02:00",
+  "updated": "2026-12-14T18:10:00+02:00",
   "headline": {
     "date": "2026-12-13",
     "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
@@ -430,6 +430,22 @@
   },
   "news": [
     {
+      "date": "2026-12-14",
+      "cat": "antrenament",
+      "title": "Spre Lecce: Thuram, posibil câteva minute; decizia pentru Bastoni, miercuri",
+      "text": "Potrivit Sky Sport, Thuram, care a lucrat individual după problema de la Dortmund, ar putea juca o parte din meciul de vineri de la Lecce, iar verdictul pentru Bastoni a fost amânat pentru miercuri. Bisseck, exclus din lot cu Torino după accidentul rutier, s-a antrenat din nou cu echipa. Çalhanoğlu și Carlos Augusto țintesc Supercoppa din 22 decembrie.",
+      "sources": [
+        [
+          "FC Inter News (Sky)",
+          "https://www.fcinternews.it/focus/i-sky-i-lecce-inter-spezzone-thuram-bastoni-verdetto-rinviato-mercoledi-1025499"
+        ],
+        [
+          "FC Inter 1908",
+          "https://www.fcinter1908.it/ultimora/inter-situazione-bisseck-e-infortunati-in-vista-lecce/"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-13",
       "cat": "antrenor",
       "title": "Chivu, după 3–3 cu Torino: „Nu e un moment simplu, îl depășim împreună”",
@@ -792,26 +808,6 @@
           "https://www.fcinternews.it/in-primo-piano/video-verso-frosinone-inter-chivu-recupera-quasi-tutti-in-porta-ancora-provedel-1024630"
         ]
       ]
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "antrenament",
-      "title": "Bonny, complet refăcut: s-a antrenat cu tot grupul înainte de Frosinone",
-      "text": "Atacantul ivorian e disponibil pentru meciul de sâmbătă, după accidentarea de la începutul lui noiembrie. Doar Çalhanoğlu și Bastoni au lucrat separat; pentru turc există un optimism prudent privind Supercupa din 22 decembrie. În atac, Sky îi vede favoriți pe Thuram și Lautaro.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/video/2026/12/03/inter-news-bonny-calhanoglu-bastoni-allenamento-1144924"
-        ],
-        [
-          "Calciomercato",
-          "https://www.calciomercato.com/notizie/inter-chivu-sorride-bonny-recuperato-per-la-partita-contro-il-frosinone-calhanoglu-e-bastoni-ancora-a-parte/blt2c6bbafcc8d45bcd"
-        ],
-        [
-          "Gianluca Di Marzio",
-          "https://www.gianlucadimarzio.com/news-calcio/inter-ultime-vista-frosinone-bonny-torna-500243"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -823,7 +819,7 @@
     {
       "player": "Alessandro Bastoni",
       "status": "out",
-      "note": "Întindere la cvadricepsul coapsei stângi (oficial, 27 nov). Circa trei săptămâni; țintă: Lecce (18 dec) sau Supercupa cu Lazio (22 dec)."
+      "note": "Întindere la cvadricepsul stâng (oficial 27 nov). Aproape de revenire: decizia pentru Lecce (18 dec) se ia miercuri, potrivit Sky Sport; ținta principală e Supercoppa (22 dec)."
     },
     {
       "player": "Carlos Augusto",
@@ -838,7 +834,7 @@
     {
       "player": "Marcus Thuram",
       "status": "doubt",
-      "note": "Fastidiu la flexorii coapsei drepte la Dortmund (9 dec); investigațiile nu au arătat leziuni. Pentru Torino (13 dec) e anunțat cel mult pe bancă, potrivit FC Inter News; ținte principale: Lecce (18 dec) și Supercoppa (22 dec)."
+      "note": "Fastidiu la flexorii coapsei drepte la Dortmund (9 dec), fără leziuni. A lucrat individual; potrivit Sky Sport, ținta e o repriză parțială la Lecce (18 dec), apoi Supercoppa (22 dec)."
     },
     {
       "player": "Ange-Yoan Bonny",
