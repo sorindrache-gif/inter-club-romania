@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:10:00+02:00",
+  "updated": "2026-12-14T10:10:00+02:00",
   "headline": {
     "date": "2026-12-13",
     "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
@@ -431,6 +431,26 @@
   "news": [
     {
       "date": "2026-12-13",
+      "cat": "antrenor",
+      "title": "Chivu, după 3–3 cu Torino: „Nu e un moment simplu, îl depășim împreună”",
+      "text": "Chivu a spus că o echipă ca Interul nu își permite să marcheze trei goluri și să nu câștige și a recunoscut că unul dintre golurile primite, dintr-o fază fixă, putea fi evitat. Antrenorul a cerut mai multă responsabilitate individuală și echilibru, refuzând să pună rezultatele pe seama absențelor.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://www.inter.it/it/notizie/intervista-chivu-inter-torino-serie-a-2026-27"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/13/chivu-inter-torino-intervista-video"
+        ],
+        [
+          "Football Italia",
+          "https://football-italia.net/chivu-inter-must-accept-reality-collective/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-13",
       "cat": "meci",
       "title": "Inter – Torino 3–3: dublă Lautaro, încă un meci cu trei goluri primite",
       "text": "Adams a deschis scorul în minutul 8, Barella a egalat (14'), dar Mandragora a readus Torino în avantaj (29'). Lautaro a restabilit egalitatea (50'), Simeone a marcat 3–2 (60'), iar după eliminarea lui Comuzzo (84'), Lautaro a stabilit scorul final în minutul 89.",
@@ -790,26 +810,6 @@
         [
           "Gianluca Di Marzio",
           "https://www.gianlucadimarzio.com/news-calcio/inter-ultime-vista-frosinone-bonny-torna-500243"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "cat": "antrenament",
-      "title": "Bonny se antrenează parțial cu grupul; poate fi convocat la Frosinone",
-      "text": "Sky Sport scrie că atacantul, oprit din 8 noiembrie de o problemă la flexorii coapsei drepte, a reluat parțial lucrul cu echipa. Antrenamentele următoare vor decide dacă intră în lot pentru Frosinone – Inter de sâmbătă sau dacă revine cu Borussia Dortmund. Bastoni și Çalhanoğlu sunt așteptați înapoi în a doua jumătate a lui decembrie.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/12/02/bonny-infortunio-inter-news"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/ultimora/appiano-bonny-rientro-parziale-gruppo-inter-frosinone/"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/12/01/serie-a-indisponibili-infortunati-squalificati-giornata-14"
         ]
       ]
     }
