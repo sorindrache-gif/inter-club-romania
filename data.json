@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:10:00+02:00",
+  "updated": "2026-12-15T10:10:00+02:00",
   "headline": {
     "date": "2026-12-13",
     "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
@@ -284,31 +284,31 @@
     }
   ],
   "table": {
-    "after": 14,
+    "after": 15,
     "rows": [
       {
         "team": "Lazio",
-        "pts": 36
+        "pts": 39
+      },
+      {
+        "team": "Milan",
+        "pts": 34
+      },
+      {
+        "team": "Inter",
+        "pts": 34
       },
       {
         "team": "Roma",
         "pts": 33
       },
       {
-        "team": "Inter",
-        "pts": 33
-      },
-      {
-        "team": "Milan",
-        "pts": 33
-      },
-      {
         "team": "Como",
-        "pts": 29
+        "pts": 32
       },
       {
         "team": "Frosinone",
-        "pts": 24
+        "pts": 27
       },
       {
         "team": "Juventus",
@@ -319,12 +319,12 @@
         "pts": 22
       },
       {
-        "team": "Napoli",
-        "pts": 19
+        "team": "Atalanta",
+        "pts": 22
       },
       {
-        "team": "Atalanta",
-        "pts": 19
+        "team": "Napoli",
+        "pts": 20
       },
       {
         "team": "Genoa",
@@ -332,15 +332,15 @@
       },
       {
         "team": "Cagliari",
-        "pts": 16
+        "pts": 17
       },
       {
         "team": "Torino",
-        "pts": 15
+        "pts": 16
       },
       {
         "team": "Monza",
-        "pts": 13
+        "pts": 16
       },
       {
         "team": "Lecce",
@@ -351,20 +351,20 @@
         "pts": 12
       },
       {
+        "team": "Sassuolo",
+        "pts": 12
+      },
+      {
         "team": "Venezia",
-        "pts": 10
+        "pts": 11
+      },
+      {
+        "team": "Parma",
+        "pts": 11
       },
       {
         "team": "Udinese",
         "pts": 9
-      },
-      {
-        "team": "Sassuolo",
-        "pts": 9
-      },
-      {
-        "team": "Parma",
-        "pts": 8
       }
     ]
   },
