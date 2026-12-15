@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:10:00+02:00",
+  "updated": "2026-12-15T18:10:00+02:00",
   "headline": {
     "date": "2026-12-13",
     "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
@@ -817,11 +817,6 @@
       "note": "Întindere la flexorii coapsei drepte (oficial, 24 nov). Lucrează separat; optimism prudent pentru Supercupa cu Lazio (22 dec)."
     },
     {
-      "player": "Alessandro Bastoni",
-      "status": "out",
-      "note": "Întindere la cvadricepsul stâng (oficial 27 nov). Aproape de revenire: decizia pentru Lecce (18 dec) se ia miercuri, potrivit Sky Sport; ținta principală e Supercoppa (22 dec)."
-    },
-    {
       "player": "Carlos Augusto",
       "status": "out",
       "note": "Ușoară întindere la soleus, piciorul drept (7 dec); ratează Dortmund (9 dec), va fi reevaluat săptămâna viitoare. Ținta: Supercoppa, 22 dec."
@@ -830,6 +825,11 @@
       "player": "Piotr Zieliński",
       "status": "out",
       "note": "Durerea la talpa piciorului stâng a revenit la Dortmund (9 dec); investigațiile nu au arătat leziuni, potrivit Gazzetta dello Sport. Absent cu Torino (13 dec), potrivit Sky Sport; optimism prudent pentru Lecce (18 dec)."
+    },
+    {
+      "player": "Alessandro Bastoni",
+      "status": "doubt",
+      "note": "Întindere la cvadricepsul stâng (oficial 27 nov). Potrivit Gazzetta dello Sport, revine la dispoziție pentru Lecce (18 dec), probabil pe bancă; decizia finală, după antrenamentul de miercuri (Sky Sport). Ținta pentru titularizare: Supercoppa (22 dec)."
     },
     {
       "player": "Marcus Thuram",
