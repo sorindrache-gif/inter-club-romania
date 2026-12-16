@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:10:00+02:00",
+  "updated": "2026-12-16T18:10:00+02:00",
   "headline": {
     "date": "2026-12-13",
     "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
@@ -431,6 +431,26 @@
   "news": [
     {
       "date": "2026-12-16",
+      "cat": "antrenament",
+      "title": "Thuram și Bastoni s-au antrenat cu grupul și merg spre convocare la Lecce",
+      "text": "Potrivit Sky Sport, Thuram și Bastoni au lucrat cu echipa în ședința de miercuri și ar urma să fie convocați pentru meciul de vineri de la Lecce. Çalhanoğlu, Zieliński și Carlos Augusto continuă programul separat și vor lipsi, iar starea lui Diouf va fi evaluată joi. Bisseck revine la dispoziția lui Chivu.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/16/thuram-bastoni-inter-lecce-news"
+        ],
+        [
+          "FC Inter 1908 (Sky)",
+          "https://www.fcinter1908.it/news/infortuni/sky-lecce-inter-thuram-bastoni-calhanoglu-zielinski/"
+        ],
+        [
+          "FC Inter News (Sky)",
+          "https://www.fcinternews.it/focus/i-sky-i-thuram-bastoni-gruppo-convocazione-lecce-1025646"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-16",
       "cat": "meci",
       "title": "Coppa Italia: Interul va întâlni Bologna în sferturi, pe San Siro",
       "text": "Bologna a eliminat-o pe Palermo, liderul din Serie B, după 1–1 în timpul regulamentar (Mbangula, Gabrielloni) și loviturile de departajare, în care Skorupski a apărat patru penalty-uri. Rossoblù vor juca sfertul de finală cu Interul pe San Siro; data meciului nu a fost încă anunțată.",
@@ -788,26 +808,6 @@
           "https://www.fcinter1908.it/ultimora/frosinone-inter-le-formazioni-ufficiali-provedel-in-porta-ce-stones-e-in-attacco/"
         ]
       ]
-    },
-    {
-      "date": "2026-12-05",
-      "cat": "meci",
-      "title": "Bonny revine: Chivu are din nou toți cei patru atacanți după 51 de zile",
-      "text": "Tuttosport notează că, odată cu revenirea ivorianului, Lautaro, Thuram, Pio Esposito și Bonny sunt disponibili în același timp pentru prima dată din octombrie. Pentru Frosinone, Thuram și Lautaro sunt favoriți ca titulari; în poartă, întrebat dacă joacă Provedel sau Martínez, Chivu a răspuns: „Amândoi”.",
-      "sources": [
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/focus/inter-chivu-bonny-rientro-attacco-1024690"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/ultimora/fcin1908-inter-chivu-ritrova-due-pedine-per-frosinone-calhanoglu-e-bastoni/"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/12/04/frosinone-inter-probabili-formazioni-14-giornata"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -827,14 +827,19 @@
       "note": "Durerea la talpa piciorului stâng a revenit la Dortmund (9 dec); investigațiile nu au arătat leziuni, potrivit Gazzetta dello Sport. Absent cu Torino (13 dec), potrivit Sky Sport; optimism prudent pentru Lecce (18 dec)."
     },
     {
-      "player": "Alessandro Bastoni",
+      "player": "Pape Diouf",
       "status": "doubt",
-      "note": "Întindere la cvadricepsul stâng (oficial 27 nov). Potrivit Gazzetta dello Sport, revine la dispoziție pentru Lecce (18 dec), probabil pe bancă; decizia finală, după antrenamentul de miercuri (Sky Sport). Ținta pentru titularizare: Supercoppa (22 dec)."
+      "note": "Condiția sa va fi evaluată joi (17 dec); potrivit Sky Sport, ar trebui să recupereze cel puțin pentru bancă la Lecce."
+    },
+    {
+      "player": "Alessandro Bastoni",
+      "status": "back",
+      "note": "Refăcut după întinderea la cvadriceps; s-a antrenat cu grupul pe 16 dec și merge spre convocare la Lecce (18 dec), probabil de pe bancă."
     },
     {
       "player": "Marcus Thuram",
-      "status": "doubt",
-      "note": "Fastidiu la flexorii coapsei drepte la Dortmund (9 dec), fără leziuni. A lucrat individual; potrivit Sky Sport, ținta e o repriză parțială la Lecce (18 dec), apoi Supercoppa (22 dec)."
+      "status": "back",
+      "note": "Refăcut după fastidiul de la Dortmund; s-a antrenat cu grupul pe 16 dec și merge spre convocare la Lecce (18 dec)."
     },
     {
       "player": "Ange-Yoan Bonny",
