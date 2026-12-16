@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:10:00+02:00",
+  "updated": "2026-12-16T10:10:00+02:00",
   "headline": {
     "date": "2026-12-13",
     "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
@@ -430,6 +430,26 @@
   },
   "news": [
     {
+      "date": "2026-12-16",
+      "cat": "meci",
+      "title": "Coppa Italia: Interul va întâlni Bologna în sferturi, pe San Siro",
+      "text": "Bologna a eliminat-o pe Palermo, liderul din Serie B, după 1–1 în timpul regulamentar (Mbangula, Gabrielloni) și loviturile de departajare, în care Skorupski a apărat patru penalty-uri. Rossoblù vor juca sfertul de finală cu Interul pe San Siro; data meciului nu a fost încă anunțată.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/bologna-palermo/risultato-gol"
+        ],
+        [
+          "Football Italia",
+          "https://football-italia.net/coppa-italia-bologna-palermo-pens/"
+        ],
+        [
+          "ESPN",
+          "https://www.espn.com/soccer/match/_/gameId/401912258"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-14",
       "cat": "antrenament",
       "title": "Spre Lecce: Thuram, posibil câteva minute; decizia pentru Bastoni, miercuri",
@@ -786,26 +806,6 @@
         [
           "Sky Sport",
           "https://sport.sky.it/calcio/serie-a/2026/12/04/frosinone-inter-probabili-formazioni-14-giornata"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "meci",
-      "title": "Spre Frosinone – Inter: revine cuplul Thuram – Lautaro, Provedel rămâne în poartă",
-      "text": "Sky Sport și Corriere dello Sport îi văd titulari pe Thuram și Lautaro, cu Provedel în poartă, deși Josep Martínez e refăcut. La mijloc se dispută un loc Zieliński și Sučić. Frosinone, pe locul 6, vine după șase victorii consecutive pe teren propriu.",
-      "sources": [
-        [
-          "Tuttosport",
-          "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153024878/frosinone-inter_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/partite/probabili-formazioni/inter-frosinone-rientri-dubbi/"
-        ],
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/in-primo-piano/video-verso-frosinone-inter-chivu-recupera-quasi-tutti-in-porta-ancora-provedel-1024630"
         ]
       ]
     }
