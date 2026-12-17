@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:10:00+02:00",
+  "updated": "2026-12-17T18:15:00+02:00",
   "headline": {
     "date": "2026-12-13",
     "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
@@ -430,6 +430,26 @@
   },
   "news": [
     {
+      "date": "2026-12-17",
+      "cat": "antrenor",
+      "title": "Chivu, înainte de Lecce: „Bastoni revine; Bisseck și-a recunoscut greșeala”",
+      "text": "La conferința de presă, Chivu a anunțat revenirea lui Bastoni și a spus că Bisseck, care și-a asumat greșeala gravă și a plătit prin excluderea din lot, poate juca la Lecce. Çalhanoğlu și Zieliński revin la antrenamentul cu grupul sâmbătă, în timp ce Carlos Augusto nu va fi probabil apt pentru Supercoppa. Antrenorul a numit nejustificate fluierăturile la adresa lui Josep Martínez.",
+      "sources": [
+        [
+          "Football Italia",
+          "https://football-italia.net/chivu-inter-obliged-to-compete-bastoni-is-back"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/17/lecce-inter-chivu-conferenza-video"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/inter-chivu-conferenza-stampa-pre-lecce-serie-a-500831"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-16",
       "cat": "antrenament",
       "title": "Thuram și Bastoni s-au antrenat cu grupul și merg spre convocare la Lecce",
@@ -788,43 +808,23 @@
           "https://www.gianlucadimarzio.com/news-calcio/frosinone-inter-chivu-post-partita-14a-giornata-serie-a-news-500335"
         ]
       ]
-    },
-    {
-      "date": "2026-12-05",
-      "cat": "meci",
-      "title": "Frosinone – Inter, echipele de start: Stones titular, Sučić regizor, Thuram și Lautaro în atac",
-      "text": "Chivu începe cu Provedel; Akanji, Stones, Carlos Augusto; Spence, Barella, Sučić, Zieliński, Dimarco; Thuram, Lautaro. Bastoni lipsește, iar Bisseck nu e disponibil. Meciul începe la 19:00, ora României, și e arbitrat de Marinelli.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/frosinone-inter/risultato-gol"
-        ],
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/in-primo-piano/i-live-i-frosinone-inter-1024730"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/ultimora/frosinone-inter-le-formazioni-ufficiali-provedel-in-porta-ce-stones-e-in-attacco/"
-        ]
-      ]
     }
   ],
   "injuries": [
     {
       "player": "Hakan Çalhanoğlu",
       "status": "out",
-      "note": "Întindere la flexorii coapsei drepte (oficial, 24 nov). Lucrează separat; optimism prudent pentru Supercupa cu Lazio (22 dec)."
+      "note": "Întindere la ischiogambierii coapsei drepte; program separat. Chivu: revine la antrenamentul cu grupul sâmbătă (19 dec), după Lecce; ținta rămâne Supercoppa (22 dec)."
     },
     {
       "player": "Carlos Augusto",
       "status": "out",
-      "note": "Ușoară întindere la soleus, piciorul drept (7 dec); ratează Dortmund (9 dec), va fi reevaluat săptămâna viitoare. Ținta: Supercoppa, 22 dec."
+      "note": "Întindere ușoară la soleus, piciorul drept (7 dec). Chivu: puțin probabil să fie disponibil pentru Supercoppa (22 dec)."
     },
     {
       "player": "Piotr Zieliński",
       "status": "out",
-      "note": "Durerea la talpa piciorului stâng a revenit la Dortmund (9 dec); investigațiile nu au arătat leziuni, potrivit Gazzetta dello Sport. Absent cu Torino (13 dec), potrivit Sky Sport; optimism prudent pentru Lecce (18 dec)."
+      "note": "Durere la talpa piciorului stâng, fără leziuni; absent la Lecce (18 dec). Chivu: revine la antrenamentul cu grupul sâmbătă (19 dec)."
     },
     {
       "player": "Andy Diouf",
