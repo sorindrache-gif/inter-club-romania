@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:15:00+02:00",
+  "updated": "2026-12-18T10:10:00+02:00",
   "headline": {
     "date": "2026-12-13",
     "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
@@ -430,6 +430,26 @@
   },
   "news": [
     {
+      "date": "2026-12-18",
+      "cat": "meci",
+      "title": "Lecce – Inter, în această seară: Thuram și Bastoni, de pe bancă",
+      "text": "Interul joacă la Lecce de la 21:45 (ora României), în etapa a 16-a. Potrivit Sky Sport și Gianluca Di Marzio, Chivu ar urma să mizeze pe 3-5-2, cu Bisseck înapoi în apărare și cu Lautaro și Pio Esposito în atac, în timp ce Thuram și Bastoni, abia refăcuți, ar porni de pe bancă în perspectiva Supercoppei cu Lazio.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/17/lecce-inter-probabili-formazioni-16-giornata"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-lecce-serie-a-500841"
+        ],
+        [
+          "FC Inter News",
+          "https://www.fcinternews.it/in-primo-piano/ipreviewi-lecce-inter-chivu-ritrova-bastoni-e-bisseck-un-dubbio-in-mezzo-1025736"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-17",
       "cat": "antrenor",
       "title": "Chivu, înainte de Lecce: „Bastoni revine; Bisseck și-a recunoscut greșeala”",
@@ -786,26 +806,6 @@
         [
           "Lega Serie A",
           "https://www.legaseriea.it/serie-a/match/abb8f480846447f4be6d6e6150186077/frosinone-vs-inter"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "cat": "antrenor",
-      "title": "Chivu după 4–4: „Avem defecte, dar nu suntem prezumțioși”",
-      "text": "Antrenorul a vorbit de un meci „cu două fețe” și a recunoscut că trei dintre golurile Frosinonei au venit din greșelile Interului. A respins acuzațiile de aroganță, a lăudat reacția din vestiar și i-a cerut lui Pio Esposito să marcheze și mai mult.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/12/05/chivu-frosinone-inter-intervista-video"
-        ],
-        [
-          "Corriere dello Sport",
-          "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/05-153069051/chivu_difende_l_inter_noi_presuntuosi_si_sta_esagerando_c_chi_sta_peggio_di_noi_"
-        ],
-        [
-          "Gianluca Di Marzio",
-          "https://www.gianlucadimarzio.com/news-calcio/frosinone-inter-chivu-post-partita-14a-giornata-serie-a-news-500335"
         ]
       ]
     }
