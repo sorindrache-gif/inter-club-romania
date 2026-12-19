@@ -1,33 +1,25 @@
 {
-  "updated": "2026-12-18T18:10:00+02:00",
+  "updated": "2026-12-19T10:10:00+02:00",
   "headline": {
-    "date": "2026-12-13",
-    "title": "Inter – Torino 3–3: Lautaro salvează un punct în minutul 89",
-    "text": "Torino a condus de două ori pe San Siro (Adams, Mandragora, Simeone), iar Interul a egalat prin Barella și o dublă a lui Lautaro, ultimul gol venind după eliminarea lui Comuzzo. Interul ajunge la 34 de puncte, la cinci lungimi de liderul Lazio, și a primit 11 goluri în ultimele patru etape de campionat. Vineri urmează Lecce – Inter.",
+    "date": "2026-12-18",
+    "title": "Lecce – Inter 1–5: victorie clară înaintea Supercoppei",
+    "text": "Pio Esposito și Barella (dublă) au marcat în prima repriză, iar după golul lui Geubbels, Thuram, la revenirea după accidentare, și Bonny au stabilit scorul final. Interul ajunge la 37 de puncte. Marți, 22 decembrie, urmează Inter – Lazio, în Supercoppa Italiana.",
     "sources": [
       [
         "Sky Sport",
-        "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/inter-torino/risultato-gol"
+        "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/lecce-inter/risultato-gol"
       ],
       [
         "Football Italia",
-        "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/"
+        "https://football-italia.net/serie-a-lecce-1-5-inter-chivu-matches-gattuso/"
       ],
       [
-        "Gianluca Di Marzio",
-        "https://www.gianlucadimarzio.com/news-calcio/inter-torino-espulsione-comuzzo-500672"
+        "Inter.it",
+        "https://www.inter.it/it/inter-tv/3d2535b0-c2ea-4b5d-b818-5f0f3274b275"
       ]
     ]
   },
   "fixtures": [
-    {
-      "date": "2026-12-18",
-      "time": "21:45",
-      "comp": "sa",
-      "round": "Etapa 16",
-      "home": "Lecce",
-      "away": "Inter"
-    },
     {
       "date": "2026-12-22",
       "time": "22:00",
@@ -62,6 +54,16 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-18",
+      "comp": "sa",
+      "round": "Etapa 16",
+      "home": "Lecce",
+      "away": "Inter",
+      "hs": 1,
+      "as": 5,
+      "scorers": "Pio Esposito 15', Barella 17', 43', Thuram 64', Bonny 83'"
+    },
     {
       "date": "2026-12-13",
       "comp": "sa",
@@ -432,6 +434,26 @@
     {
       "date": "2026-12-18",
       "cat": "meci",
+      "title": "Lecce – Inter 1–5: dublă Barella, goluri pentru Esposito, Thuram și Bonny",
+      "text": "Pio Esposito a deschis scorul în minutul 15, iar Barella a marcat de două ori (17', 43') până la pauză. Geubbels a redus diferența în repriza a doua, dar Thuram (64') și Bonny (83') au fixat scorul final pe Via del Mare.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/lecce-inter/risultato-gol"
+        ],
+        [
+          "Football Italia",
+          "https://football-italia.net/serie-a-lecce-1-5-inter-chivu-matches-gattuso/"
+        ],
+        [
+          "Inter.it",
+          "https://www.inter.it/it/inter-tv/3d2535b0-c2ea-4b5d-b818-5f0f3274b275"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "meci",
       "title": "Lecce – Inter, în această seară: Thuram și Bastoni, de pe bancă",
       "text": "Interul joacă la Lecce de la 21:45 (ora României), în etapa a 16-a. Potrivit Sky Sport și Gianluca Di Marzio, Chivu ar urma să mizeze pe 3-5-2, cu Bisseck înapoi în apărare și cu Lautaro și Pio Esposito în atac, în timp ce Thuram și Bastoni, abia refăcuți, ar porni de pe bancă în perspectiva Supercoppei cu Lazio.",
       "sources": [
@@ -786,26 +808,6 @@
         [
           "Sky Sport",
           "https://sport.sky.it/calcio/serie-a/2026/12/05/chivu-frosinone-inter-intervista-video"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "cat": "meci",
-      "title": "Frosinone – Inter 4–4: de la 1–4 la egal, cu două goluri în ultimele minute",
-      "text": "Thuram a deschis scorul în minutul 9, dar Frosinone a marcat de patru ori până la pauză (Ghedjemis, Oyono, Bobcek, Zerbin). În repriza a doua, Pio Esposito a redus din handicap, apoi Luis Henrique (90') și din nou Esposito (90'+1) au adus egalarea. Interul ajunge la 33 de puncte.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://www.inter.it/it/notizie/frosinone-inter-serie-a-2026-27"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/frosinone-inter/risultato-gol"
-        ],
-        [
-          "Lega Serie A",
-          "https://www.legaseriea.it/serie-a/match/abb8f480846447f4be6d6e6150186077/frosinone-vs-inter"
         ]
       ]
     }
