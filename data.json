@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:10:00+02:00",
+  "updated": "2026-12-20T18:10:00+02:00",
   "headline": {
     "date": "2026-12-18",
     "title": "Lecce – Inter 1–5: victorie clară înaintea Supercoppei",
@@ -432,6 +432,22 @@
   },
   "news": [
     {
+      "date": "2026-12-20",
+      "cat": "meci",
+      "title": "Spre Supercoppa cu Lazio: Carlos Augusto, singurul absent",
+      "text": "Pentru finala de marți (22:00, ora României), Chivu are la dispoziție aproape tot lotul: Çalhanoğlu și Zieliński au revenit în grup, iar Diouf s-a refăcut, singurul indisponibil fiind Carlos Augusto. Potrivit Sky Sport, Provedel ar urma să apere, iar în atac ar fi titulari Thuram și Lautaro; Tuttosport semnalează dubii în apărare și la mijlocul terenului.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/20/inter-lazio-supercoppa-news"
+        ],
+        [
+          "FC Inter News (Tuttosport)",
+          "https://www.fcinternews.it/focus/inter-lazio-probabile-formazione-chivu-1025911"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-19",
       "cat": "antrenament",
       "title": "Çalhanoğlu și Zieliński, înapoi în grup înaintea Supercoppei",
@@ -794,26 +810,6 @@
           "https://www.fcinter1908.it/news/infortuni/inter-bisseck-augusto/"
         ]
       ]
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "transfer",
-      "title": "Presa: Interul caută un fundaș în ianuarie, dar lista impune o excludere",
-      "text": "După golurile primite la Frosinone, Gazzetta dello Sport scrie că apărarea Interului are nevoie de o întărire în ianuarie. Același ziar notează că orice nou venit ar obliga clubul să excludă un jucător din lista pentru Serie A. Corriere dello Sport subliniază că Interul are cea mai slabă apărare din campionat în primele 15 minute de joc.",
-      "sources": [
-        [
-          "FC Inter News (Gazzetta dello Sport)",
-          "https://www.fcinternews.it/focus/i-gds-i-questione-liste-arrivo-preventivato-taglio-1024893"
-        ],
-        [
-          "FC Inter 1908 (Gazzetta dello Sport)",
-          "https://www.fcinter1908.it/news/rassegna-stampa/gds-inter-2-ex-mancano-come-aria-chivu-2-problemi-difesa-gennaio/"
-        ],
-        [
-          "FC Inter 1908 (Corriere dello Sport)",
-          "https://www.fcinter1908.it/news/rassegna-stampa/corsport-inter-partenze-da-incubo-peggior-difesa-nei-primi-15-chivu-sotto-accusa/"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -824,8 +820,8 @@
     },
     {
       "player": "Andy Diouf",
-      "status": "doubt",
-      "note": "Problema musculară e pe cale să se rezolve; Sky Sport anunță revenirea iminentă, Gazzetta îl vede pe bancă în Supercoppa (22 dec)."
+      "status": "back",
+      "note": "Refăcut după oboseala musculară; disponibil pentru Supercoppa (22 dec), potrivit Sky Sport."
     },
     {
       "player": "Hakan Çalhanoğlu",
