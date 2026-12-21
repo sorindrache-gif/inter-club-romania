@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:10:00+02:00",
+  "updated": "2026-12-21T10:10:00+02:00",
   "headline": {
     "date": "2026-12-18",
     "title": "Lecce – Inter 1–5: victorie clară înaintea Supercoppei",
@@ -286,19 +286,19 @@
     }
   ],
   "table": {
-    "after": 15,
+    "after": 16,
     "rows": [
       {
         "team": "Lazio",
-        "pts": 39
-      },
-      {
-        "team": "Milan",
-        "pts": 34
+        "pts": 42
       },
       {
         "team": "Inter",
-        "pts": 34
+        "pts": 37
+      },
+      {
+        "team": "Milan",
+        "pts": 35
       },
       {
         "team": "Roma",
@@ -306,7 +306,7 @@
       },
       {
         "team": "Como",
-        "pts": 32
+        "pts": 33
       },
       {
         "team": "Frosinone",
@@ -314,19 +314,27 @@
       },
       {
         "team": "Juventus",
-        "pts": 24
+        "pts": 27
       },
       {
         "team": "Bologna",
-        "pts": 22
+        "pts": 25
       },
       {
         "team": "Atalanta",
-        "pts": 22
+        "pts": 23
       },
       {
         "team": "Napoli",
-        "pts": 20
+        "pts": 21
+      },
+      {
+        "team": "Torino",
+        "pts": 19
+      },
+      {
+        "team": "Monza",
+        "pts": 19
       },
       {
         "team": "Genoa",
@@ -337,12 +345,8 @@
         "pts": 17
       },
       {
-        "team": "Torino",
-        "pts": 16
-      },
-      {
-        "team": "Monza",
-        "pts": 16
+        "team": "Sassuolo",
+        "pts": 15
       },
       {
         "team": "Lecce",
@@ -353,7 +357,7 @@
         "pts": 12
       },
       {
-        "team": "Sassuolo",
+        "team": "Udinese",
         "pts": 12
       },
       {
@@ -363,10 +367,6 @@
       {
         "team": "Parma",
         "pts": 11
-      },
-      {
-        "team": "Udinese",
-        "pts": 9
       }
     ]
   },
