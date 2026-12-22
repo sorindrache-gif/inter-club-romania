@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:05:00+02:00",
+  "updated": "2026-12-22T10:10:00+02:00",
   "headline": {
     "date": "2026-12-18",
     "title": "Lecce – Inter 1–5: victorie clară înaintea Supercoppei",
@@ -432,6 +432,26 @@
   },
   "news": [
     {
+      "date": "2026-12-21",
+      "cat": "antrenor",
+      "title": "Chivu, înaintea Supercoppei: „Finalele sunt 50/50, e nevoie de curaj”",
+      "text": "La conferința de dinaintea finalei cu Lazio, Chivu a spus că Supercoppa este un obiectiv, dar că rezultatul nu va influența restul sezonului, iar o finală se decide pe detalii. Gattuso, antrenorul Laziei, a refuzat să răspundă afirmației lui Chivu că echipa sa e favorită la titlu. Meciul începe în această seară la 22:00 (ora României), pe San Siro.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://inter.it/it/notizie/conferenza-stampa-chivu-vigilia-supercoppa-inter-lazio-2026"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/21/chivu-inter-lazio-supercoppa-italiana-conferenza-live"
+        ],
+        [
+          "Football Italia",
+          "https://football-italia.net/chivu-inter-need-courage-with-lazio-supercoppa/"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-20",
       "cat": "meci",
       "title": "Spre Supercoppa cu Lazio: Carlos Augusto, singurul absent",
@@ -788,26 +808,6 @@
         [
           "Sky Sport",
           "https://sport.sky.it/calcio/champions-league/2026/12/07/carlos-augusto-infortunio-inter-news"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "accidentare",
-      "title": "Carlos Augusto ratează meciul de la Dortmund; Bisseck revine în grup",
-      "text": "Carlos Augusto are o ușoară întindere la soleus, la piciorul drept, și nu va face deplasarea la Dortmund. Potrivit Sky Sport, va fi reevaluat săptămâna viitoare, cu ținta de a reveni pentru Supercoppa cu Lazio, pe 22 decembrie. În schimb, Bisseck a trecut peste problema la gleznă și s-a antrenat cu grupul, fiind disponibil pentru meciul de miercuri.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/champions-league/2026/12/07/carlos-augusto-infortunio-inter-news"
-        ],
-        [
-          "FC Inter News (Sky)",
-          "https://www.fcinternews.it/in-primo-piano/i-sky-i-bisseck-gruppo-carlos-ko-verra-rivalutato-settimana-prossima-1024938"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/news/infortuni/inter-bisseck-augusto/"
         ]
       ]
     }
