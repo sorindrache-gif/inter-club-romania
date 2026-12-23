@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:15:00+02:00",
+  "updated": "2026-12-23T18:10:00+02:00",
   "headline": {
     "date": "2026-12-22",
     "title": "Inter – Lazio 1–2: Supercoppa merge la Lazio",
@@ -434,6 +434,46 @@
   },
   "news": [
     {
+      "date": "2026-12-23",
+      "cat": "accidentare",
+      "title": "Dimarco, problemă musculară în Supercoppa: investigații pe 28 decembrie",
+      "text": "Dimarco a fost înlocuit la pauza finalei cu Lazio din cauza unei probleme musculare la coapsă. Investigațiile vor fi făcute la reluarea antrenamentelor, pe 28 decembrie; potrivit Sky Sport, dacă problema e ușoară, poate reveni pentru meciul cu Sassuolo, din 3 ianuarie.",
+      "sources": [
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/23/infortunio-dimarco-inter-news"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/inter-problema-muscolare-dimarco-controlli-501077"
+        ],
+        [
+          "FC Inter News",
+          "https://www.fcinternews.it/copertina/problema-muscolare-dimarco-esami-strumentali-ripresa-lavori-1026192"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "antrenor",
+      "title": "Chivu, după finala pierdută: „E amărăciune, dar întoarcem pagina”",
+      "text": "Chivu a recunoscut meritele Laziei, a vorbit despre greșeli individuale și ocazii ratate și a criticat starea gazonului de pe San Siro, precizând că nu caută scuze. Antrenorul a spus că lupta pentru titlu va continua până la final și că echipa va avea câteva zile de odihnă înainte de reluarea pregătirii.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://www.inter.it/it/notizie/chivu-intervista-post-inter-lazio-supercoppa-italiana-2026-27"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/22/inter-lazio-chivu-supercoppa-italiana-intervista-video"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/inter-chivu-parole-supercoppa-lazio-501065"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-22",
       "cat": "meci",
       "title": "Inter – Lazio 1–2: dubla lui Isaksen aduce Supercoppa la Roma",
@@ -780,42 +820,6 @@
           "https://www.uefa.com/uefachampionsleague/standings/"
         ]
       ]
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "meci",
-      "title": "Borussia Dortmund – Inter 2–1: Beier decide meciul în minutul 95",
-      "text": "Dimarco a deschis scorul la final de primă repriză, însă Guirassy a egalat din penalty în minutul 63, iar Beier a marcat golul victoriei în prelungiri, după o centrare a lui Fábio Silva. Interul rămâne la 9 puncte, pe locul 13 în faza ligii, iar Dortmund urcă pe locul 6.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://www.inter.it/it/notizie/borussia-dortmund-inter-champions-league-2026-27"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/champions-league/partite/2026/giornata-6/borussia-dortmund-inter/risultato-gol"
-        ],
-        [
-          "ESPN",
-          "https://www.espn.com/soccer/match/_/gameId/401915368/internazionale-borussia-dortmund"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "meci",
-      "title": "Dortmund – Inter, formula probabilă: Pio Esposito alături de Lautaro, Martínez în poartă",
-      "text": "Potrivit Sky Sport și Gianluca Di Marzio, Chivu ar urma să aleagă un 3-5-2 cu Josep Martínez în poartă, Pavard, Akanji și Bisseck în apărare, iar în atac pe Lautaro și Pio Esposito, Thuram pornind de pe bancă. Meciul începe la 22:00, ora României; echipele oficiale vor fi anunțate cu o oră înainte.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/champions-league/2026/12/08/b-dortmund-inter-probabili-formazioni-6-giornata"
-        ],
-        [
-          "Gianluca Di Marzio",
-          "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-borussia-dortmund-champions-league-9-dicembre-2026-500487"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -823,6 +827,11 @@
       "player": "Carlos Augusto",
       "status": "out",
       "note": "Întindere ușoară la soleus, piciorul drept (7 dec). Singurul absent sigur în Supercoppa; revenirea e așteptată la începutul lui 2027."
+    },
+    {
+      "player": "Federico Dimarco",
+      "status": "doubt",
+      "note": "Problemă musculară la coapsă în finala Supercoppei (22 dec), înlocuit la pauză. Investigații la reluarea antrenamentelor, pe 28 dec; dacă e ușoară, poate reveni cu Sassuolo (3 ian), potrivit Sky Sport."
     },
     {
       "player": "Andy Diouf",
