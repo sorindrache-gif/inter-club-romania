@@ -1,33 +1,25 @@
 {
-  "updated": "2026-12-22T18:10:00+02:00",
+  "updated": "2026-12-23T10:15:00+02:00",
   "headline": {
-    "date": "2026-12-18",
-    "title": "Lecce – Inter 1–5: victorie clară înaintea Supercoppei",
-    "text": "Pio Esposito și Barella (dublă) au marcat în prima repriză, iar după golul lui Geubbels, Thuram, la revenirea după accidentare, și Bonny au stabilit scorul final. Interul ajunge la 37 de puncte. Marți, 22 decembrie, urmează Inter – Lazio, în Supercoppa Italiana.",
+    "date": "2026-12-22",
+    "title": "Inter – Lazio 1–2: Supercoppa merge la Lazio",
+    "text": "Isaksen a marcat de două ori (29', 56'), iar Spence a redus diferența în minutul 76, cu primul său gol pentru Inter. În final, Mandas a apărat ocaziile lui Pio Esposito și Jones. Lazio câștigă a șasea Supercoppa din istorie. Interul revine pe 3 ianuarie, cu Sassuolo, în Serie A.",
     "sources": [
       [
-        "Sky Sport",
-        "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/lecce-inter/risultato-gol"
-      ],
-      [
-        "Football Italia",
-        "https://football-italia.net/serie-a-lecce-1-5-inter-chivu-matches-gattuso/"
-      ],
-      [
         "Inter.it",
-        "https://www.inter.it/it/inter-tv/3d2535b0-c2ea-4b5d-b818-5f0f3274b275"
+        "https://www.inter.it/it/notizie/inter-lazio-supercoppa-italiana-2026-27"
+      ],
+      [
+        "Sky Sport",
+        "https://sport.sky.it/calcio/serie-a/2026/12/22/inter-lazio-supercoppa-risultato-gol"
+      ],
+      [
+        "ESPN",
+        "https://www.espn.com/soccer/report/_/gameId/401928184"
       ]
     ]
   },
   "fixtures": [
-    {
-      "date": "2026-12-22",
-      "time": "22:00",
-      "comp": "sc",
-      "round": "Supercoppa",
-      "home": "Inter",
-      "away": "Lazio"
-    },
     {
       "date": "2027-01-03",
       "time": "13:30",
@@ -54,6 +46,16 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-22",
+      "comp": "sc",
+      "round": "Finala",
+      "home": "Inter",
+      "away": "Lazio",
+      "hs": 1,
+      "as": 2,
+      "scorers": "Spence 76'"
+    },
     {
       "date": "2026-12-18",
       "comp": "sa",
@@ -434,6 +436,26 @@
     {
       "date": "2026-12-22",
       "cat": "meci",
+      "title": "Inter – Lazio 1–2: dubla lui Isaksen aduce Supercoppa la Roma",
+      "text": "Lazio a deschis scorul în minutul 29, după o minge pierdută la mijlocul terenului, iar Isaksen a marcat din nou în minutul 56. Spence a redus din handicap cu un șut sub bară (76'), dar Mandas a salvat în final la încercările lui Pio Esposito și Jones.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://www.inter.it/it/notizie/inter-lazio-supercoppa-italiana-2026-27"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/22/inter-lazio-supercoppa-risultato-gol"
+        ],
+        [
+          "ESPN",
+          "https://www.espn.com/soccer/report/_/gameId/401928184"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "meci",
       "title": "Inter – Lazio, finala Supercoppei: Zieliński, spre titularizare; Çalhanoğlu, de pe bancă",
       "text": "Finala începe la 22:00 (ora României), pe San Siro. Potrivit Sky Sport și Gianluca Di Marzio, Zieliński ar urma să revină titular la mijlocul terenului, în timp ce Çalhanoğlu ar porni de pe bancă; în atac, Thuram e favorit să joace alături de Lautaro. Carlos Augusto este singurul absent sigur.",
       "sources": [
@@ -792,26 +814,6 @@
         [
           "Gianluca Di Marzio",
           "https://www.gianlucadimarzio.com/news-calcio/inter-probabile-formazione-borussia-dortmund-champions-league-9-dicembre-2026-500487"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "antrenor",
-      "title": "Chivu, înainte de Dortmund: „Am înțeles ce trebuie să facem ca să primim mai puține goluri”",
-      "text": "La conferința de presă de la Dortmund, Chivu a spus că echipa a înțeles ce trebuie schimbat în faza defensivă și a amintit cele nouă meciuri fără gol primit din acest sezon. Pentru meciul din această seară, Bastoni, Çalhanoğlu și Carlos Augusto lipsesc, Bisseck a revenit, iar din echipa Under 23 au fost convocați Leonardo Bovio și Francesco Stante.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/champions-league/2026/12/08/borussia-dortmund-inter-chivu-conferenza-video"
-        ],
-        [
-          "FC Inter 1908",
-          "https://fcinter1908.it/news/interviste/chivu-cali-tensione-dortmund-assenze-clean-sheet"
-        ],
-        [
-          "FC Inter 1908 – convocați",
-          "https://www.fcinter1908.it/champions-league/dortmund-inter-chivu-convocati-bovio-stante/"
         ]
       ]
     }
