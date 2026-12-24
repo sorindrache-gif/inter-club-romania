@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:10:00+02:00",
+  "updated": "2026-12-24T10:10:00+02:00",
   "headline": {
     "date": "2026-12-22",
     "title": "Inter – Lazio 1–2: Supercoppa merge la Lazio",
@@ -434,6 +434,22 @@
   },
   "news": [
     {
+      "date": "2026-12-24",
+      "cat": "transfer",
+      "title": "Presa: Chivu rămâne, Interul caută un fundaș și un mijlocaș în ianuarie",
+      "text": "După finala pierdută a Supercoppei, Fabrizio Romano scrie că poziția lui Chivu nu este în pericol. Potrivit Gazzetta dello Sport, clubul i-a promis antrenorului întăriri în ianuarie: un fundaș central cu experiență și un mijlocaș defensiv. Numele vehiculate sunt deocamdată doar zvonuri.",
+      "sources": [
+        [
+          "FC Inter News",
+          "https://www.fcinternews.it/in-primo-piano/chivu-rischio-mercato-punto-rinnovi-entrate-cessioni-1026186"
+        ],
+        [
+          "FC Inter News (Gazzetta dello Sport)",
+          "https://www.fcinternews.it/focus/i-gds-i-inter-mediano-sostanza-difensore-esperto-idee-gennaio-1025530"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-23",
       "cat": "accidentare",
       "title": "Dimarco, problemă musculară în Supercoppa: investigații pe 28 decembrie",
@@ -800,26 +816,6 @@
           "https://www.fcinter1908.it/news/infortuni/inter-infortunati-thuram-punto/"
         ]
       ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "meci",
-      "title": "După Dortmund, calificarea directă în optimi devine dificilă",
-      "text": "Cu 9 puncte după șase etape, Interul e pe locul 13, la două puncte de locul 8 (Sporting CP, 11). Sky Sport scrie că intrarea în primele opt devine foarte dificilă, iar Gazzetta dello Sport notează că nici două victorii cu Liverpool și Slovan Bratislava, în ianuarie, s-ar putea să nu ajungă pentru a evita play-off-ul.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/champions-league/2026/12/08/champions-league-2026-2027-classifica-6-giornata"
-        ],
-        [
-          "FC Inter News (Gazzetta dello Sport)",
-          "https://www.fcinternews.it/focus/i-gds-i-solita-disattenzione-costa-carissimo-ottavi-lontani-1025138"
-        ],
-        [
-          "UEFA",
-          "https://www.uefa.com/uefachampionsleague/standings/"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -880,9 +876,9 @@
     },
     {
       "title": "Un fundaș central în ianuarie",
-      "text": "Sky Sport anticipează cel puțin o mutare în ianuarie, cel mai probabil în apărare. După 4–4 de la Frosinone, și Gazzetta dello Sport consideră necesar un fundaș central în ianuarie; o nouă sosire ar impune o excludere din lista pentru campionat.",
+      "text": "Sky Sport și Gazzetta dello Sport anticipează cel puțin o mutare în ianuarie: un fundaș central cu experiență. Potrivit Gazzetta, clubul i-a promis lui Chivu și un mijlocaș defensiv; o nouă sosire ar impune o excludere din lista pentru campionat.",
       "level": 2,
-      "source": "https://www.fcinter1908.it/calciomercato/mercato-inter/sky-inter-fara-mercato-gennaio/"
+      "source": "https://www.fcinternews.it/focus/i-gds-i-inter-mediano-sostanza-difensore-esperto-idee-gennaio-1025530"
     },
     {
       "title": "Reînnoirile Çalhanoğlu și Thuram",
