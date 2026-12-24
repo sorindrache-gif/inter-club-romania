@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:10:00+02:00",
+  "updated": "2026-12-24T18:10:00+02:00",
   "headline": {
     "date": "2026-12-22",
     "title": "Inter – Lazio 1–2: Supercoppa merge la Lazio",
@@ -435,6 +435,22 @@
   "news": [
     {
       "date": "2026-12-24",
+      "cat": "antrenament",
+      "title": "Pauză de Crăciun: Interul reia pregătirea pe 28 decembrie",
+      "text": "După finala Supercoppei, jucătorii au primit câteva zile libere de sărbători. Potrivit Gazzetta dello Sport, reunirea la Appiano Gentile este programată luni, 28 decembrie, în vederea meciului cu Sassuolo din 3 ianuarie; în aceeași zi sunt programate și investigațiile lui Dimarco.",
+      "sources": [
+        [
+          "FC Inter News (Gazzetta dello Sport)",
+          "https://www.fcinternews.it/focus/i-gds-i-ripresa-fissata-28-dicembre-esposito-maglia-titolare-1026240"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/serie-a-sosta-natale-giorni-riposo-squadre-501040"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-24",
       "cat": "transfer",
       "title": "Presa: Chivu rămâne, Interul caută un fundaș și un mijlocaș în ianuarie",
       "text": "După finala pierdută a Supercoppei, Fabrizio Romano scrie că poziția lui Chivu nu este în pericol. Potrivit Gazzetta dello Sport, clubul i-a promis antrenorului întăriri în ianuarie: un fundaș central cu experiență și un mijlocaș defensiv. Numele vehiculate sunt deocamdată doar zvonuri.",
@@ -798,22 +814,6 @@
         [
           "FC Inter 1908 (Sky)",
           "https://www.fcinter1908.it/news/infortuni/sky-thuram-esami-fatti-nessun-comunicato-ecco-perche-e-zielinski/"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "accidentare",
-      "title": "Thuram și Zieliński, accidentați la Dortmund: ambii, spre absență cu Torino",
-      "text": "Thuram a cerut schimbarea în repriza a doua după o problemă la flexorii coapsei, iar gravitatea va fi stabilită în urma investigațiilor. Zieliński a ieșit încă din prima repriză, din cauza durerii la piciorul stâng, o problemă mai veche. Potrivit Sky Sport, prezența lor cu Torino, duminică, este aproape imposibilă; pentru Zieliński există optimism prudent în vederea meciului de la Lecce.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/12/10/thuram-zielinski-infortunio-news-inter"
-        ],
-        [
-          "FC Inter 1908",
-          "https://www.fcinter1908.it/news/infortuni/inter-infortunati-thuram-punto/"
         ]
       ]
     }
