@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:10:00+02:00",
+  "updated": "2026-12-26T10:10:00+02:00",
   "headline": {
     "date": "2026-12-22",
     "title": "Inter – Lazio 1–2: Supercoppa merge la Lazio",
@@ -434,6 +434,26 @@
   },
   "news": [
     {
+      "date": "2026-12-26",
+      "cat": "transfer",
+      "title": "Çalhanoğlu, aproape de prelungirea contractului",
+      "text": "Potrivit Gazzetta dello Sport, Çalhanoğlu a acceptat un salariu fix mai mic, compensat prin bonusuri, iar Sky Sport și Fabrizio Romano scriu că prelungirea este aproape, cu semnătura așteptată în ianuarie. Durata contractului nu a fost încă stabilită oficial.",
+      "sources": [
+        [
+          "FC Inter News (Gazzetta dello Sport)",
+          "https://www.fcinternews.it/in-primo-piano/i-gds-i-inter-calhanoglu-svolta-rinnovo-turco-accetta-riduzione-ingaggio-1025680"
+        ],
+        [
+          "FC Inter News (Fabrizio Romano)",
+          "https://www.fcinternews.it/in-primo-piano/romano-dall-inter-aspetto-centrale-rinnovo-calhanoglu-1026317"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calciomercato/video/2026/12/24/calciomercato-inter-difensore-rinnovi-news-1149508"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-24",
       "cat": "antrenament",
       "title": "Pauză de Crăciun: Interul reia pregătirea pe 28 decembrie",
@@ -794,26 +814,6 @@
         [
           "Gianluca Di Marzio",
           "https://www.gianlucadimarzio.com/news-calcio/inter-bisseck-convocati-torino-incidente-stradale-comunicato-500627"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "cat": "accidentare",
-      "title": "Thuram, investigații fără motive de îngrijorare: Interul nu va da comunicat",
-      "text": "Marcus Thuram a efectuat investigațiile la flexorii coapsei, iar potrivit Sky Sport rezultatele nu arată nimic deosebit de îngrijorător, motiv pentru care clubul nu va emite un comunicat. Gestionarea atacantului revine lui Chivu: francezul ar urma să se odihnească duminică, cu Torino, în perspectiva meciului de la Lecce și a Supercoppei cu Lazio, din 22 decembrie.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/12/11/thuram-infortunio-inter-news"
-        ],
-        [
-          "FC Inter News",
-          "https://www.fcinternews.it/in-primo-piano/esami-thuram-inter-comunicati-gestione-mani-chivu-1025245"
-        ],
-        [
-          "FC Inter 1908 (Sky)",
-          "https://www.fcinter1908.it/news/infortuni/sky-thuram-esami-fatti-nessun-comunicato-ecco-perche-e-zielinski/"
         ]
       ]
     }
