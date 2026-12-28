@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:05:00+02:00",
+  "updated": "2026-12-28T18:10:00+02:00",
   "headline": {
     "date": "2026-12-22",
     "title": "Inter – Lazio 1–2: Supercoppa merge la Lazio",
@@ -434,6 +434,26 @@
   },
   "news": [
     {
+      "date": "2026-12-28",
+      "cat": "accidentare",
+      "title": "Oficial: Dimarco, întindere la adductor; ratează Sassuolo și Lazio",
+      "text": "Investigațiile efectuate luni au arătat o întindere la adductorul drept, a anunțat clubul. Dimarco va lipsi la meciurile cu Sassuolo (3 ianuarie) și Lazio (6 ianuarie), iar ținta pentru revenire este derby d'Italia cu Juventus, pe 10 ianuarie.",
+      "sources": [
+        [
+          "Inter.it",
+          "https://inter.it/it/notizie/condizioni-infortunio-federico-dimarco-dicembre-2026"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calcio/serie-a/2026/12/28/inter-dimarco-infortunio-news"
+        ],
+        [
+          "Gianluca Di Marzio",
+          "https://www.gianlucadimarzio.com/news-calcio/inter-condizioni-dimarco-comunicato-ufficiale-501215"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-26",
       "cat": "transfer",
       "title": "Çalhanoğlu, aproape de prelungirea contractului",
@@ -796,26 +816,6 @@
           "https://www.gianlucadimarzio.com/news-calcio/inter-torino-espulsione-comuzzo-500672"
         ]
       ]
-    },
-    {
-      "date": "2026-12-12",
-      "cat": "club",
-      "title": "Bisseck, exclus din lot pentru meciul cu Torino după un accident rutier",
-      "text": "Yann Bisseck a pierdut controlul mașinii în noaptea de vineri spre sâmbătă, la Milano, și a lovit un stâlp; a fost dus la spital pentru verificări și a scăpat doar cu contuzii ușoare. Interul a anunțat oficial că fundașul nu va fi convocat cu Torino, deoarece cele întâmplate contravin principiilor de comportament ale clubului.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/12/12/bisseck-inter-incidente-auto-news"
-        ],
-        [
-          "Corriere dello Sport",
-          "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/12-153240739/l_inter_punisce_bisseck_dopo_l_incidente_d_auto_non_convocato_per_il_torino_contrario_ai_principi_comportamentali"
-        ],
-        [
-          "Gianluca Di Marzio",
-          "https://www.gianlucadimarzio.com/news-calcio/inter-bisseck-convocati-torino-incidente-stradale-comunicato-500627"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -826,8 +826,8 @@
     },
     {
       "player": "Federico Dimarco",
-      "status": "doubt",
-      "note": "Problemă musculară la coapsă în finala Supercoppei (22 dec), înlocuit la pauză. Investigații la reluarea antrenamentelor, pe 28 dec; dacă e ușoară, poate reveni cu Sassuolo (3 ian), potrivit Sky Sport."
+      "status": "out",
+      "note": "Oficial (28 dec): întindere la adductorul drept. Ratează meciurile cu Sassuolo (3 ian) și Lazio (6 ian); ținta este Inter – Juventus, pe 10 ianuarie."
     },
     {
       "player": "Andy Diouf",
