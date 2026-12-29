@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:10:00+02:00",
+  "updated": "2026-12-29T10:10:00+02:00",
   "headline": {
     "date": "2026-12-22",
     "title": "Inter – Lazio 1–2: Supercoppa merge la Lazio",
@@ -820,14 +820,14 @@
   ],
   "injuries": [
     {
-      "player": "Carlos Augusto",
-      "status": "out",
-      "note": "Întindere ușoară la soleus, piciorul drept (7 dec). Singurul absent sigur în Supercoppa; revenirea e așteptată la începutul lui 2027."
-    },
-    {
       "player": "Federico Dimarco",
       "status": "out",
       "note": "Oficial (28 dec): întindere la adductorul drept. Ratează meciurile cu Sassuolo (3 ian) și Lazio (6 ian); ținta este Inter – Juventus, pe 10 ianuarie."
+    },
+    {
+      "player": "Carlos Augusto",
+      "status": "doubt",
+      "note": "Întindere ușoară la soleus (7 dec). La reluarea antrenamentelor (28 dec) a lucrat încă separat; potrivit Di Marzio și FC Inter 1908, revine treptat și merge spre convocare cu Sassuolo (3 ian)."
     },
     {
       "player": "Andy Diouf",
