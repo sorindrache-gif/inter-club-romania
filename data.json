@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:10:00+02:00",
+  "updated": "2026-12-31T10:10:00+02:00",
   "headline": {
     "date": "2026-12-22",
     "title": "Inter – Lazio 1–2: Supercoppa merge la Lazio",
@@ -434,6 +434,26 @@
   },
   "news": [
     {
+      "date": "2026-12-31",
+      "cat": "transfer",
+      "title": "Agentul lui Çalhanoğlu: „Nu există încă un acord pentru prelungire”",
+      "text": "Gordon Stipic, agentul lui Çalhanoğlu, a declarat pentru Fabrizio Romano că nu s-a ajuns la un acord și că termenii financiari relatați de presă nu au fost stabiliți, adăugând că relația cu Interul rămâne foarte bună și negocierile continuă. Potrivit Sky Sport, părțile se vor întâlni la începutul lui ianuarie.",
+      "sources": [
+        [
+          "FC Inter News",
+          "https://www.fcinternews.it/in-primo-piano/stipic-agente-calhanoglu-romano-non-alcun-accordo-rinnovo-1026668"
+        ],
+        [
+          "Calciomercato.com",
+          "https://www.calciomercato.com/notizie/l-agente-di-calhanoglu-nessun-accordo-sul-rinnovo-con-l-inter-proseguiamo-le-trattative-mantenendo-un-ottima-relazione/bltf3d8ce4fe6af0315"
+        ],
+        [
+          "Sky Sport",
+          "https://sport.sky.it/calciomercato/2026/12/30/inter-calhanoglu-rinnovo-calciomercato-news"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-28",
       "cat": "accidentare",
       "title": "Oficial: Dimarco, întindere la adductor; ratează Sassuolo și Lazio",
@@ -796,26 +816,6 @@
           "https://football-italia.net/chivu-inter-must-accept-reality-collective/"
         ]
       ]
-    },
-    {
-      "date": "2026-12-13",
-      "cat": "meci",
-      "title": "Inter – Torino 3–3: dublă Lautaro, încă un meci cu trei goluri primite",
-      "text": "Adams a deschis scorul în minutul 8, Barella a egalat (14'), dar Mandragora a readus Torino în avantaj (29'). Lautaro a restabilit egalitatea (50'), Simeone a marcat 3–2 (60'), iar după eliminarea lui Comuzzo (84'), Lautaro a stabilit scorul final în minutul 89.",
-      "sources": [
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/inter-torino/risultato-gol"
-        ],
-        [
-          "Football Italia",
-          "https://football-italia.net/serie-a-inter-3-3-torino-lautaro-rescues-point/"
-        ],
-        [
-          "Gianluca Di Marzio",
-          "https://www.gianlucadimarzio.com/news-calcio/inter-torino-espulsione-comuzzo-500672"
-        ]
-      ]
     }
   ],
   "injuries": [
@@ -864,9 +864,9 @@
     },
     {
       "title": "Prelungire Çalhanoğlu",
-      "text": "Gazzetta dello Sport scrie că jucătorul a acceptat reducerea salariului fix, compensată prin bonusuri. Sky Sport și Corriere dello Sport anunță că prelungirea va fi oficializată în ianuarie; mai rămâne de stabilit durata.",
-      "level": 4,
-      "source": "https://www.fcinternews.it/in-primo-piano/i-gds-i-inter-calhanoglu-svolta-rinnovo-turco-accetta-riduzione-ingaggio-1025680"
+      "text": "Negocierile continuă. Agentul jucătorului, Gordon Stipic, a declarat că nu există încă un acord și că termenii economici apăruți în presă nu au fost stabiliți. Sky Sport anunță o întâlnire între club și agent la începutul lui ianuarie.",
+      "level": 3,
+      "source": "https://www.fcinternews.it/in-primo-piano/stipic-agente-calhanoglu-non-alcun-accordo-rinnovo-1026668"
     },
     {
       "title": "Dimarco: contract prelungit până în 2028, acord lung în discuție",
