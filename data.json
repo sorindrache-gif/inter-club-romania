@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:05:00+02:00",
+  "updated": "2027-01-02T10:10:00+02:00",
   "headline": {
     "date": "2026-12-22",
     "title": "Inter – Lazio 1–2: Supercoppa merge la Lazio",
@@ -434,6 +434,26 @@
   },
   "news": [
     {
+      "date": "2027-01-02",
+      "cat": "meci",
+      "title": "Spre Inter – Sassuolo: Dimarco lipsește, Carlos Augusto, spre convocare",
+      "text": "Interul începe anul 2027 duminică, de la 13:30 (ora României), cu Sassuolo, pe San Siro, în etapa a 17-a. Fără Dimarco, accidentat, Gazzetta dello Sport îi vede pe Diouf și Spence pe flancuri, iar Carlos Augusto ar urma să fie convocat și să pornească de pe bancă, potrivit Gazzetta și Corriere dello Sport. Chivu vorbește azi în conferința de presă.",
+      "sources": [
+        [
+          "FC Inter News (Gazzetta dello Sport)",
+          "https://fcinternews.it/copertina/i-gds-i-chivu-cambia-fasce-largo-diouf-spence-carlos-rientro-1026676"
+        ],
+        [
+          "FC Inter News (Corriere dello Sport)",
+          "https://www.fcinternews.it/rassegna/i-cds-i-riposo-carlos-augusto-dimarco-brasiliano-domani-1026678"
+        ],
+        [
+          "Inter.it",
+          "https://www.inter.it/it/notizie/annuncio-conferenza-stampa-chivu-inter-sassuolo-serie-a-26-27"
+        ]
+      ]
+    },
+    {
       "date": "2026-12-31",
       "cat": "transfer",
       "title": "Agentul lui Çalhanoğlu: „Nu există încă un acord pentru prelungire”",
@@ -794,26 +814,6 @@
         [
           "FC Inter 1908",
           "https://www.fcinter1908.it/ultimora/inter-situazione-bisseck-e-infortunati-in-vista-lecce/"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "cat": "antrenor",
-      "title": "Chivu, după 3–3 cu Torino: „Nu e un moment simplu, îl depășim împreună”",
-      "text": "Chivu a spus că o echipă ca Interul nu își permite să marcheze trei goluri și să nu câștige și a recunoscut că unul dintre golurile primite, dintr-o fază fixă, putea fi evitat. Antrenorul a cerut mai multă responsabilitate individuală și echilibru, refuzând să pună rezultatele pe seama absențelor.",
-      "sources": [
-        [
-          "Inter.it",
-          "https://www.inter.it/it/notizie/intervista-chivu-inter-torino-serie-a-2026-27"
-        ],
-        [
-          "Sky Sport",
-          "https://sport.sky.it/calcio/serie-a/2026/12/13/chivu-inter-torino-intervista-video"
-        ],
-        [
-          "Football Italia",
-          "https://football-italia.net/chivu-inter-must-accept-reality-collective/"
         ]
       ]
     }
